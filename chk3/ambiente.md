@@ -50,7 +50,15 @@ Conferida em `chk3/resultados/tempos_render_base.json`, gerado pelo próprio scr
 
 - Render: 1 render de aquecimento descartado; mediana de 3 renders para cada condição até 256 SPP; a referência roda 1 vez. O tempo é de parede de `bpy.ops.render.render` e inclui a sincronização da cena e a escrita do PNG (mesma definição do CHK2).
 - Filtros: mediana de 5 execuções, na CPU, com a função `cronometrar` do CHK2.
-- Sessões de render (cada uma com seu aquecimento): `base` (seed 0 e referência), `seeds` (seeds 3 a 6), `ajuste` (N = 1 a 1024, seed 0, mediana de 3 em todos os pontos), `cena2` e `tempo_igual`. Todas usam o mesmo dispositivo (OptiX, as duas GPUs). Lista completa em `chk3/tempos_render.csv`.
+- Sessões de render, cada uma com seu aquecimento e todas no mesmo dispositivo (OptiX, as duas GPUs). Lista completa em `chk3/tempos_render.csv`.
+  - `base`: seed 0 e referência da cena 1.
+  - `seeds`: seeds 3 a 6 da cena 1.
+  - `ajuste` e `ajuste_cena2`: N = 1 a 1024, seed 0, mediana de 3 em todos os pontos, uma sessão por cena.
+  - `cena2`: seeds 0 e 3 a 6 e a referência da cena 2.
+  - `tempo_igual` e `tempo_igual_cena2`: "N + extras" sem filtro e de novo N, na mesma sessão, uma por cena.
+  - `margem` e `margem_cena2`: "N + extras + k" sem filtro, com 1 repetição, porque aqui só a imagem importa; o tempo não entra em nenhuma conta.
+- Sessões descartadas: a primeira `ajuste_cena2` e a primeira `tempo_igual_cena2` saíram de 1,6 a 2,1 vezes mais lentas que a sessão `cena2`, por um motivo que não identificamos. Elas foram refeitas com a GPU ociosa. Os arquivos antigos estão em `chk3/resultados/descartado_cena2_lenta/` e não entram em nenhuma tabela.
+- `chk3/scripts/refaz_tudo.sh` refaz todas essas sessões em ordem (`REP=1` só na margem).
 
 ## Mudanças no código em relação ao CHK2
 

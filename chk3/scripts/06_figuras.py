@@ -6,7 +6,7 @@ Gera cada figura em dois temas: claro (README, chk3/figuras/) e escuro (slides, 
   mapa_psnr_cenas.png        só PSNR × custo, cenas 1 e 2 lado a lado (versão para slide)
   tempo_igual.png            Δ "N + filtro" menos "N + extras + margem sem filtro", cenas 1 e 2
   espectro_4spp.png          espectro radial do resíduo em 4 SPP e |H(f)|² do gaussiano
-  espectro_slide.png         só a razão com filtro ÷ sem filtro (versão pequena para slide)
+  espectro_slide.png         razão com filtro ÷ sem filtro, parte do ruído do gaussiano e |H(f)|² (versão para slide)
   loglog_mse.png             MSE sem filtro contra SPP, com inclinação por trecho
   recortes_<N>spp.png        regiões difíceis lado a lado, com SSIM local (seed 0)
   cenas.png                  referências das cenas 1 e 2
@@ -230,15 +230,19 @@ def espectro(t):
 
 
 def espectro_slide(t, d):
-    """Versão pequena para slide: só a razão com filtro ÷ sem filtro, com |H(f)|²."""
+    """Versão pequena para slide: razão com filtro ÷ sem filtro, a parte do ruído do gaussiano e |H(f)|²."""
     f0 = np.array(d["frequencias"])
     fig, ax = plt.subplots(figsize=(7, 4.6), constrained_layout=True)
-    for f in FILTROS[1:]:
+    ax.plot(f0, d["razao"]["gaussiano"], color=t["cor"]["gaussiano"], lw=1, alpha=0.45,
+            label="gaussiano, total (ruído + cena borrada)")
+    ax.plot(f0, d["gaussiano_parte_ruido"], color=t["cor"]["gaussiano"], lw=2.5, marker=MARCA["gaussiano"], ms=5,
+            markevery=6, label="gaussiano, só a parte do ruído")
+    for f in FILTROS[2:]:
         ax.plot(f0, d["razao"][f], color=t["cor"][f], marker=MARCA[f], ms=5, markevery=6, label=NOMES[f])
     ax.plot(f0, d["h2"], ls="--", color=t["destaque"], lw=2, label="|H(f)|² do gaussiano (teoria)")
     ax.set_xlabel("frequência (ciclos/pixel)", fontsize=12)
     ax.set_ylabel("resíduo com filtro ÷ sem filtro", fontsize=12)
-    ax.set_ylim(0, 1.3)
+    ax.set_ylim(0, 1.6)
     ax.set_xlim(0, 0.5)
     ax.legend(fontsize=10, loc="upper right")
     return fig

@@ -26,7 +26,7 @@ rodar=0
 render() {  # render <rotulo> <trabalhos> [args extras]
   local rotulo="$1" trabalhos="$2"; shift 2
   "$BLENDER" -b --factory-startup -P chk3/scripts/01_renders.py -- \
-    --trabalhos "$trabalhos" --repeticoes 3 --rotulo "$rotulo" "$@" > "$LOGS/log_render_$rotulo.txt" 2>&1
+    --trabalhos "$trabalhos" --repeticoes "${REP:-3}" --rotulo "$rotulo" "$@" > "$LOGS/log_render_$rotulo.txt" 2>&1
   grep -q "\[render\] concluído" "$LOGS/log_render_$rotulo.txt" || { echo "falhou: render $rotulo"; exit 1; }
   echo "ok: render $rotulo"
 }
@@ -70,10 +70,12 @@ for etapa in "${ETAPAS[@]}"; do
     metricas)
       "$PY" chk3/scripts/02_sanidade.py
       "$PY" chk3/scripts/05_metricas.py ;;
-    formulario)
-      "$PY" chk3/scripts/03_formulario.py ;;
+    formulario)   # imagens e gabarito; os votos só existem depois que a turma responde
+      "$PY" chk3/scripts/03_formulario.py
+      if [ -f chk3/forms/respostas.csv ]; then "$PY" chk3/scripts/08_votos.py; fi ;;
     figuras)
-      "$PY" chk3/scripts/06_figuras.py ;;
+      "$PY" chk3/scripts/06_figuras.py
+      "$PY" chk3/scripts/07_figuras_slides.py ;;
   esac
   [ "$etapa" = "$FIM" ] && break
 done

@@ -359,3 +359,13 @@ Os dados estão em `resultados/analise.json`, na chave `revisao_chk2`.
 - **Scripts:**
   - `chk3/scripts/01_renders.py` a `06_figuras.py`;
   - `refaz_tudo.sh`, que roda todos em ordem.
+
+## Reprodução do zero (03/12/2026)
+
+Rodamos `chk3/scripts/refaz_tudo.sh` do zero numa cópia do repositório.
+- **Imagens:** saíram iguais. Nas 300 linhas de métricas em comum, a maior diferença foi 0,00001 dB de PSNR e 0 de SSIM.
+- **Tempos:** variam de uma execução para outra. As amostras extras mudaram em até 2. A margem saiu +9 na cena 1 e +10 na cena 2 (aqui, +7 e +12); o teste pessimista, +29 e +18 (aqui, +21 e +17).
+- **Vitórias pelo critério:** foram as mesmas nas 24 condições.
+- **Fora do critério:** no teste pessimista da cena 1, o gaussiano em 4 SPP deixou de vencer em SSIM (+29). No tempo igual exato da cena 2, o bilateral em 1 SPP passou a vencer em SSIM (com 3 extras em vez de 4), mas continua perdendo com a margem.
+
+As tabelas acima são as da execução registrada em `chk3/resultados/`.
