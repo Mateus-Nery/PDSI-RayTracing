@@ -1,6 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-
-# renders do CHK3 (cerca de 1 GB): refeitos por chk3/scripts/refaz_tudo.sh
-chk3/renders/
