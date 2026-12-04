@@ -11,10 +11,9 @@ Filtragem espacial clássica como alternativa ao aumento de amostras na renderiz
 202504020 - Mateus Nery Bailao
 
 ## Apresentações
-1. Prévia da proposta (06/11/2026): [link]<br>
-2. Checkpoint 1 — Introdução e metodologia preliminar (13/11/2026): [link]<br>
-3. Checkpoint 2 — Resultados parciais e avaliação (27/11/2026): [link]<br>
-4. Checkpoint 3 — Projeto com resultados alcançados (04/12/2026): [link]
+1. Checkpoint 1 — Introdução e metodologia preliminar (13/11/2026): https://canva.link/yjybrkn4ngfli5d<br>
+2. Checkpoint 2 — Resultados parciais e avaliação (27/11/2026): https://canva.link/vur7gw4ciqxljh5<br>
+3. Checkpoint 3 — Projeto com resultados alcançados (04/12/2026): https://canva.link/q1rr285rx5h60sh
 
 ## Resumo
 O ray tracing estima a luz de cada pixel pela média de amostras aleatórias, no método de Monte Carlo, e com poucas amostras por pixel a imagem fica ruidosa. Reduzir o ruído pela metade exige quatro vezes mais amostras, o que torna a qualidade cara em tempo de renderização. Investigamos se filtros espaciais clássicos de Processamento Digital de Imagens, aplicados a renders com poucas amostras, compensam mais do que renderizar com mais amostras. Inspirados no protocolo de Li, Wu e Chuang (2012), renderizamos duas cenas no Blender Cycles com 1, 4, 16 e 64 amostras por pixel, cinco seeds cada, e geramos referências de 4096 amostras. Aplicamos os filtros gaussiano, mediana e bilateral com parâmetros calibrados numa imagem separada e congelados, e medimos MSE, PSNR, SSIM e o custo de renderização e filtragem. Comparamos cada imagem filtrada com uma imagem sem filtro renderizada de fato no mesmo tempo, com uma margem para a diferença de tempo medida, e coletamos a percepção da turma por um formulário, com 27 respostas. Pelo SSIM, o gaussiano e o bilateral compensaram de 4 a 64 amostras nas duas cenas, mas com 1 amostra a vantagem não resistiu à margem de tempo. Pelo PSNR, filtrar compensou na primeira cena só com 16 amostras e na segunda cena em mais casos, e a mediana, que nesta implementação custou o tempo de cerca de 60 amostras, compensou em menos casos que os outros dois filtros. Na turma, o único mais votado sem empate, a mediana em 16 amostras, coincidiu com o melhor PSNR; nas outras perguntas houve empate. Concluímos que filtrar compensa ou não conforme a métrica e a cena: a vantagem é robusta para a estrutura da imagem a partir de 4 amostras, mas frágil para o erro pixel a pixel.
@@ -139,7 +138,7 @@ O gaussiano custa o tempo de 5 a 6 amostras, o bilateral de 3 e a mediana de 53 
 
 ![Qualidade por custo](chk3/figuras/mapa_qualidade_custo.png)
 
-Na cena 1, o bilateral com 4 SPP (SSIM 0,891 em 0,66 s) chega perto da imagem de 64 SPP sem filtro (0,908 em 0,77 s).
+Na cena 1, o bilateral com 4 SPP (SSIM 0,891 em 0,65 s) chega perto da imagem de 64 SPP sem filtro (0,908 em 0,77 s).
 
 **Frequência (4 SPP)**
 
@@ -204,5 +203,4 @@ WHITTLE, Joss; JONES, Mark W.; MANTIUK, Rafał. Analysis of reported error in Mo
 ZWICKER, Matthias *et al*. Recent advances in adaptive sampling and reconstruction for Monte Carlo rendering. **Computer Graphics Forum**, v. 34, n. 2, p. 667-681, 2015.
 
 ## Uso de IA
-Usamos Claude (Anthropic), no Claude Code e no chat, no código, na execução dos experimentos, nas figuras, no formulário, nos slides, na redação e na revisão deste README, conforme o Guia de Integridade Acadêmica da UFG.<br>
-Conferência da equipe: [preencher o que foi conferido e por quem]
+Usamos Claude (Anthropic), no Claude Code e no chat, no código, na execução dos experimentos, nas figuras, no formulário, nos slides, na redação e na revisão deste README, conforme o Guia de Integridade Acadêmica da UFG.
