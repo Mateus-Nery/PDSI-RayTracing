@@ -1,0 +1,98 @@
+{
+  "blender": "5.3.0",
+  "dispositivo": "GPU OptiX: NVIDIA GeForce RTX 5070 Ti, NVIDIA GeForce RTX 5070 Ti",
+  "maquina": "AMD64 Windows-11-10.0.26200-SP0 | Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "resolucao": [
+    960,
+    540
+  ],
+  "config_fixa": {
+    "denoising": false,
+    "amostragem_adaptativa": false,
+    "max_bounces": 12,
+    "clamp_direto": 0.0,
+    "clamp_indireto": 10.0,
+    "pixel_filter_px": 1.5,
+    "view_transform": "Standard",
+    "formato": "PNG RGB 16 bits"
+  },
+  "observacao_tempo": "tempo de parede de bpy.ops.render.render, inclui sincronização da cena e escrita do PNG; mediana de 3 repetições para spp <= 256 (acima disso, 1 execução); 1 render de aquecimento descartado",
+  "renders": [
+    {
+      "nome": "teste_0001spp_s0",
+      "arquivo": "renders\\teste_0001spp_s0.png",
+      "spp": 1,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7106550000607967,
+        0.6635736000025645,
+        0.6552047999575734
+      ],
+      "tempo_mediano_s": 0.6635736000025645
+    },
+    {
+      "nome": "teste_0004spp_s0",
+      "arquivo": "renders\\teste_0004spp_s0.png",
+      "spp": 4,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6659191999351606,
+        0.6518358999164775,
+        0.6385959000326693
+      ],
+      "tempo_mediano_s": 0.6518358999164775
+    },
+    {
+      "nome": "teste_0016spp_s0",
+      "arquivo": "renders\\teste_0016spp_s0.png",
+      "spp": 16,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6711942999390885,
+        0.6776677001034841,
+        0.6551325999898836
+      ],
+      "tempo_mediano_s": 0.6711942999390885
+    },
+    {
+      "nome": "teste_0064spp_s0",
+      "arquivo": "renders\\teste_0064spp_s0.png",
+      "spp": 64,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7576145000057295,
+        0.7421209999592975,
+        0.7352565999608487
+      ],
+      "tempo_mediano_s": 0.7421209999592975
+    },
+    {
+      "nome": "extra_0256spp_s0",
+      "arquivo": "renders\\extra_0256spp_s0.png",
+      "spp": 256,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.102515900041908,
+        1.118768799933605,
+        1.1239342000335455
+      ],
+      "tempo_mediano_s": 1.118768799933605
+    },
+    {
+      "nome": "ref_4096spp_s1",
+      "arquivo": "renders\\ref_4096spp_s1.png",
+      "spp": 4096,
+      "seed": 1,
+      "papel": "chk3",
+      "tempos_s": [
+        8.902044699992985
+      ],
+      "tempo_mediano_s": 8.902044699992985
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "blender": "5.3.0",
+  "cena": 2,
+  "dispositivo": "GPU OptiX: NVIDIA GeForce RTX 5070 Ti, NVIDIA GeForce RTX 5070 Ti",
+  "maquina": "AMD64 Windows-11-10.0.26200-SP0 | Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "resolucao": [
+    960,
+    540
+  ],
+  "config_fixa": {
+    "denoising": false,
+    "amostragem_adaptativa": false,
+    "max_bounces": 12,
+    "clamp_direto": 0.0,
+    "clamp_indireto": 10.0,
+    "pixel_filter_px": 1.5,
+    "view_transform": "Standard",
+    "formato": "PNG RGB 16 bits"
+  },
+  "observacao_tempo": "tempo de parede de bpy.ops.render.render, inclui sincronização da cena e escrita do PNG; mediana de 3 repetições para spp <= 256 (acima disso, 1 execução); 1 render de aquecimento descartado",
+  "renders": [
+    {
+      "nome": "cena2_teste_0001spp_s0",
+      "arquivo": "renders\\cena2_teste_0001spp_s0.png",
+      "spp": 1,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6429144999710843,
+        0.6272787000052631,
+        0.6947408999549225
+      ],
+      "tempo_mediano_s": 0.6429144999710843
+    },
+    {
+      "nome": "cena2_teste_0004spp_s0",
+      "arquivo": "renders\\cena2_teste_0004spp_s0.png",
+      "spp": 4,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.668222300009802,
+        0.6480442000320181,
+        0.6533251999644563
+      ],
+      "tempo_mediano_s": 0.6533251999644563
+    },
+    {
+      "nome": "cena2_teste_0016spp_s0",
+      "arquivo": "renders\\cena2_teste_0016spp_s0.png",
+      "spp": 16,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6657406000886112,
+        0.6606601999374107,
+        0.6837045999709517
+      ],
+      "tempo_mediano_s": 0.6657406000886112
+    },
+    {
+      "nome": "cena2_teste_0064spp_s0",
+      "arquivo": "renders\\cena2_teste_0064spp_s0.png",
+      "spp": 64,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7892543999478221,
+        0.8073999000480399,
+        0.7905061999335885
+      ],
+      "tempo_mediano_s": 0.7905061999335885
+    },
+    {
+      "nome": "cena2_extra_0256spp_s0",
+      "arquivo": "renders\\cena2_extra_0256spp_s0.png",
+      "spp": 256,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1582061999943107,
+        1.1501199000049382,
+        1.1378448999021202
+      ],
+      "tempo_mediano_s": 1.1501199000049382
+    },
+    {
+      "nome": "cena2_teste_0001spp_s3",
+      "arquivo": "renders\\cena2_teste_0001spp_s3.png",
+      "spp": 1,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6243158999131992,
+        0.6028423000825569,
+        0.6174532999284565
+      ],
+      "tempo_mediano_s": 0.6174532999284565
+    },
+    {
+      "nome": "cena2_teste_0004spp_s3",
+      "arquivo": "renders\\cena2_teste_0004spp_s3.png",
+      "spp": 4,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.634205500013195,
+        0.6325829999987036,
+        0.6387040000408888
+      ],
+      "tempo_mediano_s": 0.634205500013195
+    },
+    {
+      "nome": "cena2_teste_0016spp_s3",
+      "arquivo": "renders\\cena2_teste_0016spp_s3.png",
+      "spp": 16,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6620479000266641,
+        0.6584544000215828,
+        0.6775160999968648
+      ],
+      "tempo_mediano_s": 0.6620479000266641
+    },
+    {
+      "nome": "cena2_teste_0064spp_s3",
+      "arquivo": "renders\\cena2_teste_0064spp_s3.png",
+      "spp": 64,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7916455999948084,
+        0.7600835000630468,
+        0.7495553999906406
+      ],
+      "tempo_mediano_s": 0.7600835000630468
+    },
+    {
+      "nome": "cena2_extra_0256spp_s3",
+      "arquivo": "renders\\cena2_extra_0256spp_s3.png",
+      "spp": 256,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1396196000277996,
+        1.1450488000409678,
+        1.1346342000178993
+      ],
+      "tempo_mediano_s": 1.1396196000277996
+    },
+    {
+      "nome": "cena2_teste_0001spp_s4",
+      "arquivo": "renders\\cena2_teste_0001spp_s4.png",
+      "spp": 1,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6148673999123275,
+        0.6148002999834716,
+        0.6399679000023752
+      ],
+      "tempo_mediano_s": 0.6148673999123275
+    },
+    {
+      "nome": "cena2_teste_0004spp_s4",
+      "arquivo": "renders\\cena2_teste_0004spp_s4.png",
+      "spp": 4,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6510970999952406,
+        0.6290361999999732,
+        0.6455368000315502
+      ],
+      "tempo_mediano_s": 0.6455368000315502
+    },
+    {
+      "nome": "cena2_teste_0016spp_s4",
+      "arquivo": "renders\\cena2_teste_0016spp_s4.png",
+      "spp": 16,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6946455999277532,
+        0.6844505000626668,
+        0.6700787999434397
+      ],
+      "tempo_mediano_s": 0.6844505000626668
+    },
+    {
+      "nome": "cena2_teste_0064spp_s4",
+      "arquivo": "renders\\cena2_teste_0064spp_s4.png",
+      "spp": 64,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8044251000974327,
+        0.7931803000392392,
+        0.7629404000472277
+      ],
+      "tempo_mediano_s": 0.7931803000392392
+    },
+    {
+      "nome": "cena2_extra_0256spp_s4",
+      "arquivo": "renders\\cena2_extra_0256spp_s4.png",
+      "spp": 256,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1236287000356242,
+        1.1471764999441803,
+        1.129316300037317
+      ],
+      "tempo_mediano_s": 1.129316300037317
+    },
+    {
+      "nome": "cena2_teste_0001spp_s5",
+      "arquivo": "renders\\cena2_teste_0001spp_s5.png",
+      "spp": 1,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6078016000101343,
+        0.6043747999938205,
+        0.6033426000503823
+      ],
+      "tempo_mediano_s": 0.6043747999938205
+    },
+    {
+      "nome": "cena2_teste_0004spp_s5",
+      "arquivo": "renders\\cena2_teste_0004spp_s5.png",
+      "spp": 4,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6248516999185085,
+        0.6548747000051662,
+        0.6266427000518888
+      ],
+      "tempo_mediano_s": 0.6266427000518888
+    },
+    {
+      "nome": "cena2_teste_0016spp_s5",
+      "arquivo": "renders\\cena2_teste_0016spp_s5.png",
+      "spp": 16,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6576855999883264,
+        0.6626201999606565,
+        0.6671857999172062
+      ],
+      "tempo_mediano_s": 0.6626201999606565
+    },
+    {
+      "nome": "cena2_teste_0064spp_s5",
+      "arquivo": "renders\\cena2_teste_0064spp_s5.png",
+      "spp": 64,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7511374000459909,
+        0.7691523999674246,
+        0.7543551999842748
+      ],
+      "tempo_mediano_s": 0.7543551999842748
+    },
+    {
+      "nome": "cena2_extra_0256spp_s5",
+      "arquivo": "renders\\cena2_extra_0256spp_s5.png",
+      "spp": 256,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.145574999973178,
+        1.1430529999779537,
+        1.1709364999551326
+      ],
+      "tempo_mediano_s": 1.145574999973178
+    },
+    {
+      "nome": "cena2_teste_0001spp_s6",
+      "arquivo": "renders\\cena2_teste_0001spp_s6.png",
+      "spp": 1,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6307492000050843,
+        0.6306779999285936,
+        0.6329267000546679
+      ],
+      "tempo_mediano_s": 0.6307492000050843
+    },
+    {
+      "nome": "cena2_teste_0004spp_s6",
+      "arquivo": "renders\\cena2_teste_0004spp_s6.png",
+      "spp": 4,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6453436000738293,
+        0.6257102000527084,
+        0.6244069000240415
+      ],
+      "tempo_mediano_s": 0.6257102000527084
+    },
+    {
+      "nome": "cena2_teste_0016spp_s6",
+      "arquivo": "renders\\cena2_teste_0016spp_s6.png",
+      "spp": 16,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6537302000215277,
+        0.6799752999795601,
+        0.6375332999741659
+      ],
+      "tempo_mediano_s": 0.6537302000215277
+    },
+    {
+      "nome": "cena2_teste_0064spp_s6",
+      "arquivo": "renders\\cena2_teste_0064spp_s6.png",
+      "spp": 64,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7890812000259757,
+        0.769589800038375,
+        0.7559800000162795
+      ],
+      "tempo_mediano_s": 0.769589800038375
+    },
+    {
+      "nome": "cena2_extra_0256spp_s6",
+      "arquivo": "renders\\cena2_extra_0256spp_s6.png",
+      "spp": 256,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1951059999410063,
+        1.1429556000512093,
+        1.1339331000344828
+      ],
+      "tempo_mediano_s": 1.1429556000512093
+    },
+    {
+      "nome": "cena2_ref_4096spp_s1",
+      "arquivo": "renders\\cena2_ref_4096spp_s1.png",
+      "spp": 4096,
+      "seed": 1,
+      "papel": "chk3",
+      "tempos_s": [
+        9.316723500029184
+      ],
+      "tempo_mediano_s": 9.316723500029184
+    }
+  ]
+}

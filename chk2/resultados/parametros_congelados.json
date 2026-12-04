@@ -1,0 +1,25 @@
+{
+  "criterio": "maior SSIM contra a referência 4096 SPP (seed 1), na imagem de calibração 16 SPP (seed 2)",
+  "ssim_calibracao_sem_filtro": 0.7864181399345398,
+  "filtros": {
+    "gaussiano": {
+      "parametros": {
+        "sigma": 0.75
+      },
+      "ssim_calibracao": 0.9325337409973145
+    },
+    "mediana": {
+      "parametros": {
+        "janela": 3
+      },
+      "ssim_calibracao": 0.939178466796875
+    },
+    "bilateral": {
+      "parametros": {
+        "sigma_espacial": 3.0,
+        "sigma_cor": 0.3
+      },
+      "ssim_calibracao": 0.959788978099823
+    }
+  }
+}

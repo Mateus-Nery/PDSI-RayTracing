@@ -1,0 +1,283 @@
+{
+  "blender": "5.3.0",
+  "cena": 1,
+  "dispositivo": "GPU OptiX: NVIDIA GeForce RTX 5070 Ti, NVIDIA GeForce RTX 5070 Ti",
+  "maquina": "AMD64 Windows-11-10.0.26200-SP0 | Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "resolucao": [
+    960,
+    540
+  ],
+  "config_fixa": {
+    "denoising": false,
+    "amostragem_adaptativa": false,
+    "max_bounces": 12,
+    "clamp_direto": 0.0,
+    "clamp_indireto": 10.0,
+    "pixel_filter_px": 1.5,
+    "view_transform": "Standard",
+    "formato": "PNG RGB 16 bits"
+  },
+  "observacao_tempo": "tempo de parede de bpy.ops.render.render, inclui sincronização da cena e escrita do PNG; mediana de 3 repetições para spp <= 256 (acima disso, 1 execução); 1 render de aquecimento descartado",
+  "renders": [
+    {
+      "nome": "teste_0001spp_s3",
+      "arquivo": "renders\\teste_0001spp_s3.png",
+      "spp": 1,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7722208000486717,
+        0.6835199000779539,
+        0.6500865999842063
+      ],
+      "tempo_mediano_s": 0.6835199000779539
+    },
+    {
+      "nome": "teste_0004spp_s3",
+      "arquivo": "renders\\teste_0004spp_s3.png",
+      "spp": 4,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6660681999055669,
+        0.6549837000202388,
+        0.6642611999996006
+      ],
+      "tempo_mediano_s": 0.6642611999996006
+    },
+    {
+      "nome": "teste_0016spp_s3",
+      "arquivo": "renders\\teste_0016spp_s3.png",
+      "spp": 16,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7117123000789434,
+        0.7000688000116497,
+        0.6854475999716669
+      ],
+      "tempo_mediano_s": 0.7000688000116497
+    },
+    {
+      "nome": "teste_0064spp_s3",
+      "arquivo": "renders\\teste_0064spp_s3.png",
+      "spp": 64,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8033697000937536,
+        0.7983996999682859,
+        0.7718213000334799
+      ],
+      "tempo_mediano_s": 0.7983996999682859
+    },
+    {
+      "nome": "extra_0256spp_s3",
+      "arquivo": "renders\\extra_0256spp_s3.png",
+      "spp": 256,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1150851999409497,
+        1.1573289000662044,
+        1.1537334999302402
+      ],
+      "tempo_mediano_s": 1.1537334999302402
+    },
+    {
+      "nome": "teste_0001spp_s4",
+      "arquivo": "renders\\teste_0001spp_s4.png",
+      "spp": 1,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6900733999209478,
+        0.669447899912484,
+        0.6287257999647409
+      ],
+      "tempo_mediano_s": 0.669447899912484
+    },
+    {
+      "nome": "teste_0004spp_s4",
+      "arquivo": "renders\\teste_0004spp_s4.png",
+      "spp": 4,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7193408999592066,
+        0.6432408000109717,
+        0.6260844999924302
+      ],
+      "tempo_mediano_s": 0.6432408000109717
+    },
+    {
+      "nome": "teste_0016spp_s4",
+      "arquivo": "renders\\teste_0016spp_s4.png",
+      "spp": 16,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.666099299909547,
+        0.6768091000849381,
+        0.6969573999522254
+      ],
+      "tempo_mediano_s": 0.6768091000849381
+    },
+    {
+      "nome": "teste_0064spp_s4",
+      "arquivo": "renders\\teste_0064spp_s4.png",
+      "spp": 64,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7755756000988185,
+        0.7394757999572903,
+        0.7738003999693319
+      ],
+      "tempo_mediano_s": 0.7738003999693319
+    },
+    {
+      "nome": "extra_0256spp_s4",
+      "arquivo": "renders\\extra_0256spp_s4.png",
+      "spp": 256,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.113346999976784,
+        1.1459352999227121,
+        1.1034414999885485
+      ],
+      "tempo_mediano_s": 1.113346999976784
+    },
+    {
+      "nome": "teste_0001spp_s5",
+      "arquivo": "renders\\teste_0001spp_s5.png",
+      "spp": 1,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6283090999349952,
+        0.6374044000403956,
+        0.6441897000186145
+      ],
+      "tempo_mediano_s": 0.6374044000403956
+    },
+    {
+      "nome": "teste_0004spp_s5",
+      "arquivo": "renders\\teste_0004spp_s5.png",
+      "spp": 4,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6610303000779822,
+        0.6476978999562562,
+        0.6459834000561386
+      ],
+      "tempo_mediano_s": 0.6476978999562562
+    },
+    {
+      "nome": "teste_0016spp_s5",
+      "arquivo": "renders\\teste_0016spp_s5.png",
+      "spp": 16,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6727967000333592,
+        0.6657562999753281,
+        0.6511092000873759
+      ],
+      "tempo_mediano_s": 0.6657562999753281
+    },
+    {
+      "nome": "teste_0064spp_s5",
+      "arquivo": "renders\\teste_0064spp_s5.png",
+      "spp": 64,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7708103999029845,
+        0.7838803000049666,
+        0.769484999938868
+      ],
+      "tempo_mediano_s": 0.7708103999029845
+    },
+    {
+      "nome": "extra_0256spp_s5",
+      "arquivo": "renders\\extra_0256spp_s5.png",
+      "spp": 256,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1455556000582874,
+        1.130840600002557,
+        1.1419723000144586
+      ],
+      "tempo_mediano_s": 1.1419723000144586
+    },
+    {
+      "nome": "teste_0001spp_s6",
+      "arquivo": "renders\\teste_0001spp_s6.png",
+      "spp": 1,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6391055000713095,
+        0.6486087999073789,
+        0.6370643998961896
+      ],
+      "tempo_mediano_s": 0.6391055000713095
+    },
+    {
+      "nome": "teste_0004spp_s6",
+      "arquivo": "renders\\teste_0004spp_s6.png",
+      "spp": 4,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.640320900012739,
+        0.6425648999866098,
+        0.6881966999499127
+      ],
+      "tempo_mediano_s": 0.6425648999866098
+    },
+    {
+      "nome": "teste_0016spp_s6",
+      "arquivo": "renders\\teste_0016spp_s6.png",
+      "spp": 16,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.6847314999904484,
+        0.7305332000833005,
+        0.7002972000045702
+      ],
+      "tempo_mediano_s": 0.7002972000045702
+    },
+    {
+      "nome": "teste_0064spp_s6",
+      "arquivo": "renders\\teste_0064spp_s6.png",
+      "spp": 64,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7989524999866262,
+        0.768906700075604,
+        0.7505038999952376
+      ],
+      "tempo_mediano_s": 0.768906700075604
+    },
+    {
+      "nome": "extra_0256spp_s6",
+      "arquivo": "renders\\extra_0256spp_s6.png",
+      "spp": 256,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1149816000834107,
+        1.0992584999185055,
+        1.1014221999794245
+      ],
+      "tempo_mediano_s": 1.1014221999794245
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "b_s_por_amostra": {
+    "1": 0.0019117446354810308,
+    "2": 0.0019951190663333998
+  },
+  "regra": "extras = ceil(t_filtro / b_cena), t_filtro = mediana das seeds na cena",
+  "seeds": [
+    0,
+    3,
+    4,
+    5,
+    6
+  ],
+  "plano": [
+    {
+      "cena": 1,
+      "spp": 1,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009335999959148467,
+      "extras": 5,
+      "spp_sem_filtro": 6
+    },
+    {
+      "cena": 1,
+      "spp": 1,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11374910001177341,
+      "extras": 60,
+      "spp_sem_filtro": 61
+    },
+    {
+      "cena": 1,
+      "spp": 1,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004865800030529499,
+      "extras": 3,
+      "spp_sem_filtro": 4
+    },
+    {
+      "cena": 1,
+      "spp": 4,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009335400070995092,
+      "extras": 5,
+      "spp_sem_filtro": 9
+    },
+    {
+      "cena": 1,
+      "spp": 4,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11950979998800904,
+      "extras": 63,
+      "spp_sem_filtro": 67
+    },
+    {
+      "cena": 1,
+      "spp": 4,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004786700010299683,
+      "extras": 3,
+      "spp_sem_filtro": 7
+    },
+    {
+      "cena": 1,
+      "spp": 16,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009638199931941926,
+      "extras": 6,
+      "spp_sem_filtro": 22
+    },
+    {
+      "cena": 1,
+      "spp": 16,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11682620004285127,
+      "extras": 62,
+      "spp_sem_filtro": 78
+    },
+    {
+      "cena": 1,
+      "spp": 16,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004839900066144764,
+      "extras": 3,
+      "spp_sem_filtro": 19
+    },
+    {
+      "cena": 1,
+      "spp": 64,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009126399992965162,
+      "extras": 5,
+      "spp_sem_filtro": 69
+    },
+    {
+      "cena": 1,
+      "spp": 64,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11488180002197623,
+      "extras": 61,
+      "spp_sem_filtro": 125
+    },
+    {
+      "cena": 1,
+      "spp": 64,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004923500004224479,
+      "extras": 3,
+      "spp_sem_filtro": 67
+    },
+    {
+      "cena": 2,
+      "spp": 1,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.00929399998858571,
+      "extras": 5,
+      "spp_sem_filtro": 6
+    },
+    {
+      "cena": 2,
+      "spp": 1,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11615340004209429,
+      "extras": 59,
+      "spp_sem_filtro": 60
+    },
+    {
+      "cena": 2,
+      "spp": 1,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004850600031204522,
+      "extras": 3,
+      "spp_sem_filtro": 4
+    },
+    {
+      "cena": 2,
+      "spp": 4,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009482000023126602,
+      "extras": 5,
+      "spp_sem_filtro": 9
+    },
+    {
+      "cena": 2,
+      "spp": 4,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11774679995141923,
+      "extras": 60,
+      "spp_sem_filtro": 64
+    },
+    {
+      "cena": 2,
+      "spp": 4,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004828999983146787,
+      "extras": 3,
+      "spp_sem_filtro": 7
+    },
+    {
+      "cena": 2,
+      "spp": 16,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009803300024941564,
+      "extras": 5,
+      "spp_sem_filtro": 21
+    },
+    {
+      "cena": 2,
+      "spp": 16,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.11231160000897944,
+      "extras": 57,
+      "spp_sem_filtro": 73
+    },
+    {
+      "cena": 2,
+      "spp": 16,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.004739500000141561,
+      "extras": 3,
+      "spp_sem_filtro": 19
+    },
+    {
+      "cena": 2,
+      "spp": 64,
+      "filtro": "gaussiano",
+      "tempo_filtro_mediano_s": 0.009348200052045286,
+      "extras": 5,
+      "spp_sem_filtro": 69
+    },
+    {
+      "cena": 2,
+      "spp": 64,
+      "filtro": "mediana",
+      "tempo_filtro_mediano_s": 0.10462289990391582,
+      "extras": 53,
+      "spp_sem_filtro": 117
+    },
+    {
+      "cena": 2,
+      "spp": 64,
+      "filtro": "bilateral",
+      "tempo_filtro_mediano_s": 0.0047848999965935946,
+      "extras": 3,
+      "spp_sem_filtro": 67
+    }
+  ]
+}

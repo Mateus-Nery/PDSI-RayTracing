@@ -1,0 +1,19 @@
+{
+  "regra": "k = ceil(|diferença de tempo| / b_cena); render sem filtro com N + extras + k",
+  "cenas": {
+    "1": {
+      "b_s_por_amostra": 0.0019117446354810308,
+      "maior_dif_media_s": 0.013157119997777045,
+      "maior_dif_seed_s": 0.0396772000240162,
+      "k_media": 7,
+      "k_seed": 21
+    },
+    "2": {
+      "b_s_por_amostra": 0.004534894761536215,
+      "maior_dif_media_s": 0.05044660000130534,
+      "maior_dif_seed_s": 0.09529299999121577,
+      "k_media": 12,
+      "k_seed": 22
+    }
+  }
+}

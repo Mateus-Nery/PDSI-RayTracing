@@ -1,0 +1,55 @@
+C:\dev\PDSI-RayTracing\chk3\scripts\01_renders.py:76: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\dev\PDSI-RayTracing\chk3\scripts\01_renders.py:171: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  mundo.use_nodes = True
+00:02.328  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:03.250  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\_aquecimento.png'
+00:03.984  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0001spp_s0.png'
+00:04.672  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0001spp_s0.png'
+00:05.312  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0001spp_s0.png'
+Info: Saved as "cena_teste_chk3.blend"
+[render] ajuste_0001spp_s0: 0.69 s (repetições: 3)
+00:05.984  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0002spp_s0.png'
+00:06.640  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0002spp_s0.png'
+00:07.312  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0002spp_s0.png'
+[render] ajuste_0002spp_s0: 0.66 s (repetições: 3)
+00:08.015  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0004spp_s0.png'
+00:08.672  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0004spp_s0.png'
+00:09.344  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0004spp_s0.png'
+[render] ajuste_0004spp_s0: 0.68 s (repetições: 3)
+00:10.047  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0008spp_s0.png'
+00:10.734  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0008spp_s0.png'
+00:11.437  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0008spp_s0.png'
+[render] ajuste_0008spp_s0: 0.70 s (repetições: 3)
+00:12.125  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0016spp_s0.png'
+00:12.781  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0016spp_s0.png'
+00:13.453  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0016spp_s0.png'
+[render] ajuste_0016spp_s0: 0.67 s (repetições: 3)
+00:14.140  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0032spp_s0.png'
+00:14.828  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0032spp_s0.png'
+00:15.547  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0032spp_s0.png'
+[render] ajuste_0032spp_s0: 0.70 s (repetições: 3)
+00:16.312  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0064spp_s0.png'
+00:17.094  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0064spp_s0.png'
+00:17.859  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0064spp_s0.png'
+[render] ajuste_0064spp_s0: 0.77 s (repetições: 3)
+00:18.750  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0128spp_s0.png'
+00:19.640  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0128spp_s0.png'
+00:20.562  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0128spp_s0.png'
+[render] ajuste_0128spp_s0: 0.90 s (repetições: 3)
+00:21.703  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0256spp_s0.png'
+00:22.844  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0256spp_s0.png'
+00:24.000  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0256spp_s0.png'
+[render] ajuste_0256spp_s0: 1.15 s (repetições: 3)
+00:25.609  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0512spp_s0.png'
+00:27.219  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0512spp_s0.png'
+00:28.890  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_0512spp_s0.png'
+[render] ajuste_0512spp_s0: 1.62 s (repetições: 3)
+00:31.515  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_1024spp_s0.png'
+00:34.172  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_1024spp_s0.png'
+00:36.765  render           | Saved: 'C:\dev\PDSI-RayTracing\chk3\renders\ajuste_1024spp_s0.png'
+[render] ajuste_1024spp_s0: 2.63 s (repetições: 3)
+[render] concluído
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

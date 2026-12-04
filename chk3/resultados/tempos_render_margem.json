@@ -1,0 +1,1233 @@
+{
+  "blender": "5.3.0",
+  "cena": 1,
+  "dispositivo": "GPU OptiX: NVIDIA GeForce RTX 5070 Ti, NVIDIA GeForce RTX 5070 Ti",
+  "maquina": "AMD64 Windows-11-10.0.26200-SP0 | Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "resolucao": [
+    960,
+    540
+  ],
+  "config_fixa": {
+    "denoising": false,
+    "amostragem_adaptativa": false,
+    "max_bounces": 12,
+    "clamp_direto": 0.0,
+    "clamp_indireto": 10.0,
+    "pixel_filter_px": 1.5,
+    "view_transform": "Standard",
+    "formato": "PNG RGB 16 bits"
+  },
+  "observacao_tempo": "tempo de parede de bpy.ops.render.render, inclui sincronização da cena e escrita do PNG; mediana de 1 repetições para spp <= 256 (acima disso, 1 execução); 1 render de aquecimento descartado",
+  "renders": [
+    {
+      "nome": "margem_0011spp_s0",
+      "arquivo": "renders\\margem_0011spp_s0.png",
+      "spp": 11,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8059453999157995
+      ],
+      "tempo_mediano_s": 0.8059453999157995
+    },
+    {
+      "nome": "margem_0013spp_s0",
+      "arquivo": "renders\\margem_0013spp_s0.png",
+      "spp": 13,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.800233899964951
+      ],
+      "tempo_mediano_s": 0.800233899964951
+    },
+    {
+      "nome": "margem_0014spp_s0",
+      "arquivo": "renders\\margem_0014spp_s0.png",
+      "spp": 14,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8128200999926776
+      ],
+      "tempo_mediano_s": 0.8128200999926776
+    },
+    {
+      "nome": "margem_0016spp_s0",
+      "arquivo": "renders\\margem_0016spp_s0.png",
+      "spp": 16,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8360482999123633
+      ],
+      "tempo_mediano_s": 0.8360482999123633
+    },
+    {
+      "nome": "margem_0025spp_s0",
+      "arquivo": "renders\\margem_0025spp_s0.png",
+      "spp": 25,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8506081999512389
+      ],
+      "tempo_mediano_s": 0.8506081999512389
+    },
+    {
+      "nome": "margem_0026spp_s0",
+      "arquivo": "renders\\margem_0026spp_s0.png",
+      "spp": 26,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8364957999438047
+      ],
+      "tempo_mediano_s": 0.8364957999438047
+    },
+    {
+      "nome": "margem_0027spp_s0",
+      "arquivo": "renders\\margem_0027spp_s0.png",
+      "spp": 27,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8374486000975594
+      ],
+      "tempo_mediano_s": 0.8374486000975594
+    },
+    {
+      "nome": "margem_0028spp_s0",
+      "arquivo": "renders\\margem_0028spp_s0.png",
+      "spp": 28,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8394790999591351
+      ],
+      "tempo_mediano_s": 0.8394790999591351
+    },
+    {
+      "nome": "margem_0029spp_s0",
+      "arquivo": "renders\\margem_0029spp_s0.png",
+      "spp": 29,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.849903600057587
+      ],
+      "tempo_mediano_s": 0.849903600057587
+    },
+    {
+      "nome": "margem_0030spp_s0",
+      "arquivo": "renders\\margem_0030spp_s0.png",
+      "spp": 30,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8345519000431523
+      ],
+      "tempo_mediano_s": 0.8345519000431523
+    },
+    {
+      "nome": "margem_0040spp_s0",
+      "arquivo": "renders\\margem_0040spp_s0.png",
+      "spp": 40,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.881789599894546
+      ],
+      "tempo_mediano_s": 0.881789599894546
+    },
+    {
+      "nome": "margem_0043spp_s0",
+      "arquivo": "renders\\margem_0043spp_s0.png",
+      "spp": 43,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9206277000484988
+      ],
+      "tempo_mediano_s": 0.9206277000484988
+    },
+    {
+      "nome": "margem_0068spp_s0",
+      "arquivo": "renders\\margem_0068spp_s0.png",
+      "spp": 68,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9980563999852166
+      ],
+      "tempo_mediano_s": 0.9980563999852166
+    },
+    {
+      "nome": "margem_0074spp_s0",
+      "arquivo": "renders\\margem_0074spp_s0.png",
+      "spp": 74,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.958938300027512
+      ],
+      "tempo_mediano_s": 0.958938300027512
+    },
+    {
+      "nome": "margem_0076spp_s0",
+      "arquivo": "renders\\margem_0076spp_s0.png",
+      "spp": 76,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0153433000668883
+      ],
+      "tempo_mediano_s": 1.0153433000668883
+    },
+    {
+      "nome": "margem_0082spp_s0",
+      "arquivo": "renders\\margem_0082spp_s0.png",
+      "spp": 82,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0064191999845207
+      ],
+      "tempo_mediano_s": 1.0064191999845207
+    },
+    {
+      "nome": "margem_0085spp_s0",
+      "arquivo": "renders\\margem_0085spp_s0.png",
+      "spp": 85,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9808745000045747
+      ],
+      "tempo_mediano_s": 0.9808745000045747
+    },
+    {
+      "nome": "margem_0088spp_s0",
+      "arquivo": "renders\\margem_0088spp_s0.png",
+      "spp": 88,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9993342999368906
+      ],
+      "tempo_mediano_s": 0.9993342999368906
+    },
+    {
+      "nome": "margem_0090spp_s0",
+      "arquivo": "renders\\margem_0090spp_s0.png",
+      "spp": 90,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9832402999745682
+      ],
+      "tempo_mediano_s": 0.9832402999745682
+    },
+    {
+      "nome": "margem_0099spp_s0",
+      "arquivo": "renders\\margem_0099spp_s0.png",
+      "spp": 99,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.051349600078538
+      ],
+      "tempo_mediano_s": 1.051349600078538
+    },
+    {
+      "nome": "margem_0132spp_s0",
+      "arquivo": "renders\\margem_0132spp_s0.png",
+      "spp": 132,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1490413000574335
+      ],
+      "tempo_mediano_s": 1.1490413000574335
+    },
+    {
+      "nome": "margem_0146spp_s0",
+      "arquivo": "renders\\margem_0146spp_s0.png",
+      "spp": 146,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1724799000658095
+      ],
+      "tempo_mediano_s": 1.1724799000658095
+    },
+    {
+      "nome": "margem_0011spp_s3",
+      "arquivo": "renders\\margem_0011spp_s3.png",
+      "spp": 11,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7967246000189334
+      ],
+      "tempo_mediano_s": 0.7967246000189334
+    },
+    {
+      "nome": "margem_0013spp_s3",
+      "arquivo": "renders\\margem_0013spp_s3.png",
+      "spp": 13,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7708627000683919
+      ],
+      "tempo_mediano_s": 0.7708627000683919
+    },
+    {
+      "nome": "margem_0014spp_s3",
+      "arquivo": "renders\\margem_0014spp_s3.png",
+      "spp": 14,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7911284000147134
+      ],
+      "tempo_mediano_s": 0.7911284000147134
+    },
+    {
+      "nome": "margem_0016spp_s3",
+      "arquivo": "renders\\margem_0016spp_s3.png",
+      "spp": 16,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7900219999719411
+      ],
+      "tempo_mediano_s": 0.7900219999719411
+    },
+    {
+      "nome": "margem_0025spp_s3",
+      "arquivo": "renders\\margem_0025spp_s3.png",
+      "spp": 25,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8241910000797361
+      ],
+      "tempo_mediano_s": 0.8241910000797361
+    },
+    {
+      "nome": "margem_0026spp_s3",
+      "arquivo": "renders\\margem_0026spp_s3.png",
+      "spp": 26,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.829054499976337
+      ],
+      "tempo_mediano_s": 0.829054499976337
+    },
+    {
+      "nome": "margem_0027spp_s3",
+      "arquivo": "renders\\margem_0027spp_s3.png",
+      "spp": 27,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8214766999008134
+      ],
+      "tempo_mediano_s": 0.8214766999008134
+    },
+    {
+      "nome": "margem_0028spp_s3",
+      "arquivo": "renders\\margem_0028spp_s3.png",
+      "spp": 28,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8236752999946475
+      ],
+      "tempo_mediano_s": 0.8236752999946475
+    },
+    {
+      "nome": "margem_0029spp_s3",
+      "arquivo": "renders\\margem_0029spp_s3.png",
+      "spp": 29,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8341589000774547
+      ],
+      "tempo_mediano_s": 0.8341589000774547
+    },
+    {
+      "nome": "margem_0030spp_s3",
+      "arquivo": "renders\\margem_0030spp_s3.png",
+      "spp": 30,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8520928000798449
+      ],
+      "tempo_mediano_s": 0.8520928000798449
+    },
+    {
+      "nome": "margem_0040spp_s3",
+      "arquivo": "renders\\margem_0040spp_s3.png",
+      "spp": 40,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9158934999722987
+      ],
+      "tempo_mediano_s": 0.9158934999722987
+    },
+    {
+      "nome": "margem_0043spp_s3",
+      "arquivo": "renders\\margem_0043spp_s3.png",
+      "spp": 43,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8939226999646053
+      ],
+      "tempo_mediano_s": 0.8939226999646053
+    },
+    {
+      "nome": "margem_0068spp_s3",
+      "arquivo": "renders\\margem_0068spp_s3.png",
+      "spp": 68,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9534962000325322
+      ],
+      "tempo_mediano_s": 0.9534962000325322
+    },
+    {
+      "nome": "margem_0074spp_s3",
+      "arquivo": "renders\\margem_0074spp_s3.png",
+      "spp": 74,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9820331999799237
+      ],
+      "tempo_mediano_s": 0.9820331999799237
+    },
+    {
+      "nome": "margem_0076spp_s3",
+      "arquivo": "renders\\margem_0076spp_s3.png",
+      "spp": 76,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9959610000951216
+      ],
+      "tempo_mediano_s": 0.9959610000951216
+    },
+    {
+      "nome": "margem_0082spp_s3",
+      "arquivo": "renders\\margem_0082spp_s3.png",
+      "spp": 82,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9777723000152037
+      ],
+      "tempo_mediano_s": 0.9777723000152037
+    },
+    {
+      "nome": "margem_0085spp_s3",
+      "arquivo": "renders\\margem_0085spp_s3.png",
+      "spp": 85,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0257074000546709
+      ],
+      "tempo_mediano_s": 1.0257074000546709
+    },
+    {
+      "nome": "margem_0088spp_s3",
+      "arquivo": "renders\\margem_0088spp_s3.png",
+      "spp": 88,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1751940000103787
+      ],
+      "tempo_mediano_s": 1.1751940000103787
+    },
+    {
+      "nome": "margem_0090spp_s3",
+      "arquivo": "renders\\margem_0090spp_s3.png",
+      "spp": 90,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0116961000021547
+      ],
+      "tempo_mediano_s": 1.0116961000021547
+    },
+    {
+      "nome": "margem_0099spp_s3",
+      "arquivo": "renders\\margem_0099spp_s3.png",
+      "spp": 99,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0719101000577211
+      ],
+      "tempo_mediano_s": 1.0719101000577211
+    },
+    {
+      "nome": "margem_0132spp_s3",
+      "arquivo": "renders\\margem_0132spp_s3.png",
+      "spp": 132,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.148114199982956
+      ],
+      "tempo_mediano_s": 1.148114199982956
+    },
+    {
+      "nome": "margem_0146spp_s3",
+      "arquivo": "renders\\margem_0146spp_s3.png",
+      "spp": 146,
+      "seed": 3,
+      "papel": "chk3",
+      "tempos_s": [
+        1.2708536999998614
+      ],
+      "tempo_mediano_s": 1.2708536999998614
+    },
+    {
+      "nome": "margem_0011spp_s4",
+      "arquivo": "renders\\margem_0011spp_s4.png",
+      "spp": 11,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7848514000652358
+      ],
+      "tempo_mediano_s": 0.7848514000652358
+    },
+    {
+      "nome": "margem_0013spp_s4",
+      "arquivo": "renders\\margem_0013spp_s4.png",
+      "spp": 13,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7938764999853447
+      ],
+      "tempo_mediano_s": 0.7938764999853447
+    },
+    {
+      "nome": "margem_0014spp_s4",
+      "arquivo": "renders\\margem_0014spp_s4.png",
+      "spp": 14,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8093249999219552
+      ],
+      "tempo_mediano_s": 0.8093249999219552
+    },
+    {
+      "nome": "margem_0016spp_s4",
+      "arquivo": "renders\\margem_0016spp_s4.png",
+      "spp": 16,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7897716000443324
+      ],
+      "tempo_mediano_s": 0.7897716000443324
+    },
+    {
+      "nome": "margem_0025spp_s4",
+      "arquivo": "renders\\margem_0025spp_s4.png",
+      "spp": 25,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7924192999489605
+      ],
+      "tempo_mediano_s": 0.7924192999489605
+    },
+    {
+      "nome": "margem_0026spp_s4",
+      "arquivo": "renders\\margem_0026spp_s4.png",
+      "spp": 26,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.824110500048846
+      ],
+      "tempo_mediano_s": 0.824110500048846
+    },
+    {
+      "nome": "margem_0027spp_s4",
+      "arquivo": "renders\\margem_0027spp_s4.png",
+      "spp": 27,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8397143000038341
+      ],
+      "tempo_mediano_s": 0.8397143000038341
+    },
+    {
+      "nome": "margem_0028spp_s4",
+      "arquivo": "renders\\margem_0028spp_s4.png",
+      "spp": 28,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8276811999967322
+      ],
+      "tempo_mediano_s": 0.8276811999967322
+    },
+    {
+      "nome": "margem_0029spp_s4",
+      "arquivo": "renders\\margem_0029spp_s4.png",
+      "spp": 29,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7901308999862522
+      ],
+      "tempo_mediano_s": 0.7901308999862522
+    },
+    {
+      "nome": "margem_0030spp_s4",
+      "arquivo": "renders\\margem_0030spp_s4.png",
+      "spp": 30,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8582472999114543
+      ],
+      "tempo_mediano_s": 0.8582472999114543
+    },
+    {
+      "nome": "margem_0040spp_s4",
+      "arquivo": "renders\\margem_0040spp_s4.png",
+      "spp": 40,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9216931000119075
+      ],
+      "tempo_mediano_s": 0.9216931000119075
+    },
+    {
+      "nome": "margem_0043spp_s4",
+      "arquivo": "renders\\margem_0043spp_s4.png",
+      "spp": 43,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9680048000300303
+      ],
+      "tempo_mediano_s": 0.9680048000300303
+    },
+    {
+      "nome": "margem_0068spp_s4",
+      "arquivo": "renders\\margem_0068spp_s4.png",
+      "spp": 68,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.965417500003241
+      ],
+      "tempo_mediano_s": 0.965417500003241
+    },
+    {
+      "nome": "margem_0074spp_s4",
+      "arquivo": "renders\\margem_0074spp_s4.png",
+      "spp": 74,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9808598000090569
+      ],
+      "tempo_mediano_s": 0.9808598000090569
+    },
+    {
+      "nome": "margem_0076spp_s4",
+      "arquivo": "renders\\margem_0076spp_s4.png",
+      "spp": 76,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9702548999339342
+      ],
+      "tempo_mediano_s": 0.9702548999339342
+    },
+    {
+      "nome": "margem_0082spp_s4",
+      "arquivo": "renders\\margem_0082spp_s4.png",
+      "spp": 82,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9843403999693692
+      ],
+      "tempo_mediano_s": 0.9843403999693692
+    },
+    {
+      "nome": "margem_0085spp_s4",
+      "arquivo": "renders\\margem_0085spp_s4.png",
+      "spp": 85,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0199547000229359
+      ],
+      "tempo_mediano_s": 1.0199547000229359
+    },
+    {
+      "nome": "margem_0088spp_s4",
+      "arquivo": "renders\\margem_0088spp_s4.png",
+      "spp": 88,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0140975000103936
+      ],
+      "tempo_mediano_s": 1.0140975000103936
+    },
+    {
+      "nome": "margem_0090spp_s4",
+      "arquivo": "renders\\margem_0090spp_s4.png",
+      "spp": 90,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0385711000999436
+      ],
+      "tempo_mediano_s": 1.0385711000999436
+    },
+    {
+      "nome": "margem_0099spp_s4",
+      "arquivo": "renders\\margem_0099spp_s4.png",
+      "spp": 99,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0622084999922663
+      ],
+      "tempo_mediano_s": 1.0622084999922663
+    },
+    {
+      "nome": "margem_0132spp_s4",
+      "arquivo": "renders\\margem_0132spp_s4.png",
+      "spp": 132,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1315885999938473
+      ],
+      "tempo_mediano_s": 1.1315885999938473
+    },
+    {
+      "nome": "margem_0146spp_s4",
+      "arquivo": "renders\\margem_0146spp_s4.png",
+      "spp": 146,
+      "seed": 4,
+      "papel": "chk3",
+      "tempos_s": [
+        1.173135600052774
+      ],
+      "tempo_mediano_s": 1.173135600052774
+    },
+    {
+      "nome": "margem_0011spp_s5",
+      "arquivo": "renders\\margem_0011spp_s5.png",
+      "spp": 11,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7998341000638902
+      ],
+      "tempo_mediano_s": 0.7998341000638902
+    },
+    {
+      "nome": "margem_0013spp_s5",
+      "arquivo": "renders\\margem_0013spp_s5.png",
+      "spp": 13,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7750766000244766
+      ],
+      "tempo_mediano_s": 0.7750766000244766
+    },
+    {
+      "nome": "margem_0014spp_s5",
+      "arquivo": "renders\\margem_0014spp_s5.png",
+      "spp": 14,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8105338999303058
+      ],
+      "tempo_mediano_s": 0.8105338999303058
+    },
+    {
+      "nome": "margem_0016spp_s5",
+      "arquivo": "renders\\margem_0016spp_s5.png",
+      "spp": 16,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7954341999720782
+      ],
+      "tempo_mediano_s": 0.7954341999720782
+    },
+    {
+      "nome": "margem_0025spp_s5",
+      "arquivo": "renders\\margem_0025spp_s5.png",
+      "spp": 25,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.831476700026542
+      ],
+      "tempo_mediano_s": 0.831476700026542
+    },
+    {
+      "nome": "margem_0026spp_s5",
+      "arquivo": "renders\\margem_0026spp_s5.png",
+      "spp": 26,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8537653000093997
+      ],
+      "tempo_mediano_s": 0.8537653000093997
+    },
+    {
+      "nome": "margem_0027spp_s5",
+      "arquivo": "renders\\margem_0027spp_s5.png",
+      "spp": 27,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8247960000298917
+      ],
+      "tempo_mediano_s": 0.8247960000298917
+    },
+    {
+      "nome": "margem_0028spp_s5",
+      "arquivo": "renders\\margem_0028spp_s5.png",
+      "spp": 28,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8423707000911236
+      ],
+      "tempo_mediano_s": 0.8423707000911236
+    },
+    {
+      "nome": "margem_0029spp_s5",
+      "arquivo": "renders\\margem_0029spp_s5.png",
+      "spp": 29,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8288045999361202
+      ],
+      "tempo_mediano_s": 0.8288045999361202
+    },
+    {
+      "nome": "margem_0030spp_s5",
+      "arquivo": "renders\\margem_0030spp_s5.png",
+      "spp": 30,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8446462999563664
+      ],
+      "tempo_mediano_s": 0.8446462999563664
+    },
+    {
+      "nome": "margem_0040spp_s5",
+      "arquivo": "renders\\margem_0040spp_s5.png",
+      "spp": 40,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9238999999361113
+      ],
+      "tempo_mediano_s": 0.9238999999361113
+    },
+    {
+      "nome": "margem_0043spp_s5",
+      "arquivo": "renders\\margem_0043spp_s5.png",
+      "spp": 43,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9302863000193611
+      ],
+      "tempo_mediano_s": 0.9302863000193611
+    },
+    {
+      "nome": "margem_0068spp_s5",
+      "arquivo": "renders\\margem_0068spp_s5.png",
+      "spp": 68,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9543627001112327
+      ],
+      "tempo_mediano_s": 0.9543627001112327
+    },
+    {
+      "nome": "margem_0074spp_s5",
+      "arquivo": "renders\\margem_0074spp_s5.png",
+      "spp": 74,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9660928000230342
+      ],
+      "tempo_mediano_s": 0.9660928000230342
+    },
+    {
+      "nome": "margem_0076spp_s5",
+      "arquivo": "renders\\margem_0076spp_s5.png",
+      "spp": 76,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9911225000396371
+      ],
+      "tempo_mediano_s": 0.9911225000396371
+    },
+    {
+      "nome": "margem_0082spp_s5",
+      "arquivo": "renders\\margem_0082spp_s5.png",
+      "spp": 82,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0026960000395775
+      ],
+      "tempo_mediano_s": 1.0026960000395775
+    },
+    {
+      "nome": "margem_0085spp_s5",
+      "arquivo": "renders\\margem_0085spp_s5.png",
+      "spp": 85,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.988912699976936
+      ],
+      "tempo_mediano_s": 0.988912699976936
+    },
+    {
+      "nome": "margem_0088spp_s5",
+      "arquivo": "renders\\margem_0088spp_s5.png",
+      "spp": 88,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0347950999857858
+      ],
+      "tempo_mediano_s": 1.0347950999857858
+    },
+    {
+      "nome": "margem_0090spp_s5",
+      "arquivo": "renders\\margem_0090spp_s5.png",
+      "spp": 90,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9949275000253692
+      ],
+      "tempo_mediano_s": 0.9949275000253692
+    },
+    {
+      "nome": "margem_0099spp_s5",
+      "arquivo": "renders\\margem_0099spp_s5.png",
+      "spp": 99,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0647574999602512
+      ],
+      "tempo_mediano_s": 1.0647574999602512
+    },
+    {
+      "nome": "margem_0132spp_s5",
+      "arquivo": "renders\\margem_0132spp_s5.png",
+      "spp": 132,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.255146300070919
+      ],
+      "tempo_mediano_s": 1.255146300070919
+    },
+    {
+      "nome": "margem_0146spp_s5",
+      "arquivo": "renders\\margem_0146spp_s5.png",
+      "spp": 146,
+      "seed": 5,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1800578000256792
+      ],
+      "tempo_mediano_s": 1.1800578000256792
+    },
+    {
+      "nome": "margem_0011spp_s6",
+      "arquivo": "renders\\margem_0011spp_s6.png",
+      "spp": 11,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7716916999779642
+      ],
+      "tempo_mediano_s": 0.7716916999779642
+    },
+    {
+      "nome": "margem_0013spp_s6",
+      "arquivo": "renders\\margem_0013spp_s6.png",
+      "spp": 13,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7696820000419393
+      ],
+      "tempo_mediano_s": 0.7696820000419393
+    },
+    {
+      "nome": "margem_0014spp_s6",
+      "arquivo": "renders\\margem_0014spp_s6.png",
+      "spp": 14,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.7859254999784753
+      ],
+      "tempo_mediano_s": 0.7859254999784753
+    },
+    {
+      "nome": "margem_0016spp_s6",
+      "arquivo": "renders\\margem_0016spp_s6.png",
+      "spp": 16,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.793961999937892
+      ],
+      "tempo_mediano_s": 0.793961999937892
+    },
+    {
+      "nome": "margem_0025spp_s6",
+      "arquivo": "renders\\margem_0025spp_s6.png",
+      "spp": 25,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.822514700004831
+      ],
+      "tempo_mediano_s": 0.822514700004831
+    },
+    {
+      "nome": "margem_0026spp_s6",
+      "arquivo": "renders\\margem_0026spp_s6.png",
+      "spp": 26,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8342656999593601
+      ],
+      "tempo_mediano_s": 0.8342656999593601
+    },
+    {
+      "nome": "margem_0027spp_s6",
+      "arquivo": "renders\\margem_0027spp_s6.png",
+      "spp": 27,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8030209999997169
+      ],
+      "tempo_mediano_s": 0.8030209999997169
+    },
+    {
+      "nome": "margem_0028spp_s6",
+      "arquivo": "renders\\margem_0028spp_s6.png",
+      "spp": 28,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8200708000222221
+      ],
+      "tempo_mediano_s": 0.8200708000222221
+    },
+    {
+      "nome": "margem_0029spp_s6",
+      "arquivo": "renders\\margem_0029spp_s6.png",
+      "spp": 29,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8234832999296486
+      ],
+      "tempo_mediano_s": 0.8234832999296486
+    },
+    {
+      "nome": "margem_0030spp_s6",
+      "arquivo": "renders\\margem_0030spp_s6.png",
+      "spp": 30,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.8353131000185385
+      ],
+      "tempo_mediano_s": 0.8353131000185385
+    },
+    {
+      "nome": "margem_0040spp_s6",
+      "arquivo": "renders\\margem_0040spp_s6.png",
+      "spp": 40,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9110315999714658
+      ],
+      "tempo_mediano_s": 0.9110315999714658
+    },
+    {
+      "nome": "margem_0043spp_s6",
+      "arquivo": "renders\\margem_0043spp_s6.png",
+      "spp": 43,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9056574999121949
+      ],
+      "tempo_mediano_s": 0.9056574999121949
+    },
+    {
+      "nome": "margem_0068spp_s6",
+      "arquivo": "renders\\margem_0068spp_s6.png",
+      "spp": 68,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9631902000401169
+      ],
+      "tempo_mediano_s": 0.9631902000401169
+    },
+    {
+      "nome": "margem_0074spp_s6",
+      "arquivo": "renders\\margem_0074spp_s6.png",
+      "spp": 74,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9573902999982238
+      ],
+      "tempo_mediano_s": 0.9573902999982238
+    },
+    {
+      "nome": "margem_0076spp_s6",
+      "arquivo": "renders\\margem_0076spp_s6.png",
+      "spp": 76,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9939870999660343
+      ],
+      "tempo_mediano_s": 0.9939870999660343
+    },
+    {
+      "nome": "margem_0082spp_s6",
+      "arquivo": "renders\\margem_0082spp_s6.png",
+      "spp": 82,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0037560000782833
+      ],
+      "tempo_mediano_s": 1.0037560000782833
+    },
+    {
+      "nome": "margem_0085spp_s6",
+      "arquivo": "renders\\margem_0085spp_s6.png",
+      "spp": 85,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0132851999951527
+      ],
+      "tempo_mediano_s": 1.0132851999951527
+    },
+    {
+      "nome": "margem_0088spp_s6",
+      "arquivo": "renders\\margem_0088spp_s6.png",
+      "spp": 88,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0141949000535533
+      ],
+      "tempo_mediano_s": 1.0141949000535533
+    },
+    {
+      "nome": "margem_0090spp_s6",
+      "arquivo": "renders\\margem_0090spp_s6.png",
+      "spp": 90,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.043065599980764
+      ],
+      "tempo_mediano_s": 1.043065599980764
+    },
+    {
+      "nome": "margem_0099spp_s6",
+      "arquivo": "renders\\margem_0099spp_s6.png",
+      "spp": 99,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0171540000010282
+      ],
+      "tempo_mediano_s": 1.0171540000010282
+    },
+    {
+      "nome": "margem_0132spp_s6",
+      "arquivo": "renders\\margem_0132spp_s6.png",
+      "spp": 132,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.1122979000210762
+      ],
+      "tempo_mediano_s": 1.1122979000210762
+    },
+    {
+      "nome": "margem_0146spp_s6",
+      "arquivo": "renders\\margem_0146spp_s6.png",
+      "spp": 146,
+      "seed": 6,
+      "papel": "chk3",
+      "tempos_s": [
+        1.2017103999387473
+      ],
+      "tempo_mediano_s": 1.2017103999387473
+    }
+  ]
+}

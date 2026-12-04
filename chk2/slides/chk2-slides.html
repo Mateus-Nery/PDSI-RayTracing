@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CHK2 · Ray tracing: do ruído à imagem limpa</title>
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root {
+    --ink: #191919; --ink2: #5c5c5c; --line: #e3e3e3; --bg: #ffffff; --soft: #f6f5f2;
+    --accent: #c2410c; --g: #257de0; --m: #f47230; --b: #00b894; --s: #666666;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #ddd; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); }
+  .slide { width: 1920px; height: 1080px; background: var(--bg); position: relative; overflow: hidden;
+           padding: 90px 110px 80px; page-break-after: always; display: flex; flex-direction: column; }
+  .kicker { font-size: 24px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  h1 { font-size: 62px; line-height: 1.08; font-weight: 700; margin-top: 14px; letter-spacing: -0.01em; }
+  h2 { font-size: 30px; font-weight: 700; margin-bottom: 14px; }
+  p, li { font-size: 28px; line-height: 1.4; color: var(--ink); }
+  .muted { color: var(--ink2); }
+  .foot { position: absolute; left: 110px; right: 110px; bottom: 36px; display: flex; justify-content: space-between;
+          font-size: 19px; color: var(--ink2); }
+  .body { flex: 1; display: flex; gap: 60px; margin-top: 44px; min-height: 0; }
+  .col { flex: 1; min-width: 0; }
+  img.fig { width: 100%; height: auto; display: block; }
+  .take { background: var(--soft); border-left: 8px solid var(--accent); padding: 26px 32px; border-radius: 6px; }
+  .take p { font-size: 28px; }
+  .big { font-size: 84px; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
+  .stat { margin-bottom: 34px; }
+  .stat .lbl { font-size: 24px; color: var(--ink2); margin-top: 8px; line-height: 1.3; }
+  ul { padding-left: 34px; } li { margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 24px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: var(--ink2); font-weight: 600; border-bottom: 2px solid var(--ink); padding: 9px 14px; }
+  td { padding: 5px 14px; border-bottom: 1px solid var(--line); }
+  .tbl16 table { font-size: 22px; } .tbl16 th { padding: 6px 14px; }
+  img.fig.lim { width: auto; max-width: 100%; max-height: 560px; align-self: center; }
+  td.n, th.n { text-align: right; }
+  tr.grp td { border-top: 2px solid #bbb; }
+  .best { font-weight: 700; }
+  .dot { display: inline-block; width: 16px; height: 16px; border-radius: 50%; margin-right: 10px; vertical-align: 1px; }
+  .chip { display: inline-block; font-size: 21px; padding: 6px 14px; border-radius: 999px; background: var(--soft); margin: 0 8px 8px 0; }
+  .ok { color: #0a7a3a; font-weight: 700; }
+  .cover { background: #111; color: #fff; }
+  .cover h1 { color: #fff; font-size: 92px; }
+  .cover .kicker { color: #fb923c; }
+  .cover p { color: #d6d6d6; }
+  .cover .foot { color: #9a9a9a; }
+  .hero-img { position: absolute; right: 0; top: 0; height: 100%; width: 52%; object-fit: cover; opacity: .9;
+              mask-image: linear-gradient(to right, transparent, #000 35%); -webkit-mask-image: linear-gradient(to right, transparent, #000 35%); }
+  .src { font-size: 18px; color: var(--ink2); margin-top: 14px; }
+  .flow { display: flex; align-items: stretch; gap: 18px; margin-top: 10px; }
+  .flow div { flex: 1; background: var(--soft); border-radius: 8px; padding: 18px 20px; font-size: 23px; line-height: 1.3; }
+  .flow b { display: block; font-size: 25px; margin-bottom: 6px; }
+  .refs p { font-size: 20px; line-height: 1.35; margin-bottom: 10px; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide cover">
+  <img class="hero-img" src="../renders/ref_4096spp.png" alt="">
+  <div style="max-width: 980px; margin-top: 120px; position: relative;">
+    <div class="kicker">PDSI · Checkpoint 2 · Equipe Turing</div>
+    <h1 style="margin-top: 26px;">Ray tracing: do ruído à imagem limpa</h1>
+    <p style="font-size: 34px; margin-top: 30px;">Métricas e resultados parciais</p>
+    <p style="font-size: 24px; margin-top: 60px;">Felipe Brito Albernaz · João Vítor Fernandes Ferreira<br>Gustavo de Almeida Leite · Mateus Nery Bailao</p>
+  </div>
+  <div class="foot"><span>github.com/Mateus-Nery/PDSI-RayTracing</span><span>27/11/2026</span></div>
+</section>
+
+<!-- 2 · TURING -->
+<section class="slide">
+  <div class="kicker">Contexto · por que o nome Turing</div>
+  <h1>Nem a primeira GPU de ray tracing dispensa o filtro</h1>
+  <div class="body">
+    <div class="col">
+      <div class="stat"><div class="big">10 GigaRays/s</div><div class="lbl">RT Cores da arquitetura Turing, até 25× o ray tracing da geração Pascal (NVIDIA, ago. 2018)</div></div>
+      <div class="stat"><div class="big">≈ 80 raios</div><div class="lbl">por pixel, por quadro, em 1920 × 1080 a 60 quadros/s: 10<sup>10</sup> ÷ (1920 × 1080 × 60). Cada caminho de luz gasta vários raios (quiques e raios de sombra), então sobram poucas amostras por pixel.</div></div>
+    </div>
+    <div class="col">
+      <div class="take" style="margin-bottom: 34px;">
+        <p><b>A resposta da própria NVIDIA foi filtrar.</b> Junto com a RTX, em mar. 2018, veio um módulo de <i>denoiser</i> de ray tracing; a Turing traz Tensor Cores (até 500 trilhões de operações tensoriais por segundo) para limpar a imagem com IA.</p>
+      </div>
+      <p>Nosso trabalho testa a versão clássica de PDSI dessa ideia: <b>filtros espaciais sobre a imagem final</b>, sem IA e sem dados extras da cena.</p>
+      <p class="src">Fontes: NVIDIA Newsroom, 19/03/2018 (NVIDIA RTX) e 13/08/2018 (Turing; Quadro RTX). O cálculo de raios por pixel é nosso.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>2</span></div>
+</section>
+
+<!-- 3 · EXECUÇÃO -->
+<section class="slide">
+  <div class="kicker">Ato 4 · Execução</div>
+  <h1>O protocolo rodou por inteiro</h1>
+  <div style="margin-top: 36px;">
+    <span class="chip"><span class="ok">✓</span> Cena no Blender Cycles</span>
+    <span class="chip"><span class="ok">✓</span> Renders 1 · 4 · 16 · 64 SPP (seed 0)</span>
+    <span class="chip"><span class="ok">✓</span> Calibração 16 SPP (seed 2)</span>
+    <span class="chip"><span class="ok">✓</span> Referência 4096 SPP (seed 1)</span>
+    <span class="chip"><span class="ok">✓</span> Parâmetros congelados</span>
+    <span class="chip"><span class="ok">✓</span> 16 condições medidas</span>
+  </div>
+  <img class="fig" style="margin-top: 34px;" src="../figuras/fig1_sequencia_renders.png" alt="Sequência de renders">
+  <div class="body" style="margin-top: 30px;">
+    <div class="col"><p class="muted" style="font-size: 24px;">Blender 5.3 · GPU Apple M5 (Metal) · 960 × 540 · PNG 16 bits · denoiser e amostragem adaptativa desligados · cena com xadrez, tijolos, vidro (cáustica) e luz pequena</p></div>
+    <div class="col"><p class="muted" style="font-size: 24px;">Tempo = parte fixa de ~0,30 s + <b>~17 ms por SPP</b>. Por isso 64 SPP custa 4×, e não 64×, o tempo de 1 SPP.</p></div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>3</span></div>
+</section>
+
+<!-- 4 · CALIBRAÇÃO -->
+<section class="slide">
+  <div class="kicker">Ato 4 · Calibração</div>
+  <h1>Parâmetros escolhidos fora das imagens avaliadas</h1>
+  <img class="fig" style="margin-top: 40px;" src="../figuras/fig7_calibracao.png" alt="Calibração">
+  <div class="body" style="margin-top: 30px;">
+    <div class="col"><p><span class="dot" style="background: var(--g)"></span><b>Gaussiano</b> σ = 0,75 px</p></div>
+    <div class="col"><p><span class="dot" style="background: var(--m)"></span><b>Mediana</b> janela 3 × 3</p></div>
+    <div class="col"><p><span class="dot" style="background: var(--b)"></span><b>Bilateral</b> σ<sub>esp</sub> = 3 px · σ<sub>cor</sub> = 0,3</p></div>
+  </div>
+  <p class="muted" style="font-size: 23px;">Critério: maior SSIM contra a referência, na imagem de calibração. O mesmo conjunto vale para os quatro níveis de amostragem.</p>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>4</span></div>
+</section>
+
+<!-- 5 · TABELA -->
+<section class="slide">
+  <div class="kicker">Resultados · métricas</div>
+  <h1>As 16 condições contra a referência</h1>
+  <div class="body" style="gap: 70px; margin-top: 30px;">
+    <div class="col tbl16" style="flex: 1.35;">
+      <table>
+        <tr><th>SPP</th><th>Condição</th><th class="n">PSNR (dB)</th><th class="n">SSIM</th><th class="n">Custo (s)</th></tr>
+        <tr class="grp"><td>1</td><td>Sem filtro</td><td class="n">19,26</td><td class="n">0,458</td><td class="n">0,35</td></tr>
+        <tr><td></td><td>Gaussiano</td><td class="n best">24,83</td><td class="n">0,744</td><td class="n">0,36</td></tr>
+        <tr><td></td><td>Mediana</td><td class="n">22,46</td><td class="n best">0,774</td><td class="n">0,45</td></tr>
+        <tr><td></td><td>Bilateral</td><td class="n">21,19</td><td class="n">0,674</td><td class="n">0,36</td></tr>
+        <tr class="grp"><td>4</td><td>Sem filtro</td><td class="n">24,38</td><td class="n">0,616</td><td class="n">0,42</td></tr>
+        <tr><td></td><td>Gaussiano</td><td class="n best">29,49</td><td class="n">0,863</td><td class="n">0,42</td></tr>
+        <tr><td></td><td>Mediana</td><td class="n">28,45</td><td class="n">0,855</td><td class="n">0,51</td></tr>
+        <tr><td></td><td>Bilateral</td><td class="n">27,68</td><td class="n best">0,891</td><td class="n">0,42</td></tr>
+        <tr class="grp"><td>16</td><td>Sem filtro</td><td class="n">29,72</td><td class="n">0,786</td><td class="n">0,61</td></tr>
+        <tr><td></td><td>Gaussiano</td><td class="n">32,09</td><td class="n">0,933</td><td class="n">0,61</td></tr>
+        <tr><td></td><td>Mediana</td><td class="n best">32,92</td><td class="n">0,940</td><td class="n">0,70</td></tr>
+        <tr><td></td><td>Bilateral</td><td class="n">32,62</td><td class="n best">0,959</td><td class="n">0,61</td></tr>
+        <tr class="grp"><td>64</td><td>Sem filtro</td><td class="n">35,19</td><td class="n">0,908</td><td class="n">1,40</td></tr>
+        <tr><td></td><td>Gaussiano</td><td class="n">32,99</td><td class="n">0,962</td><td class="n">1,41</td></tr>
+        <tr><td></td><td>Mediana</td><td class="n">34,87</td><td class="n">0,971</td><td class="n">1,49</td></tr>
+        <tr><td></td><td>Bilateral</td><td class="n best">35,56</td><td class="n best">0,979</td><td class="n">1,41</td></tr>
+      </table>
+    </div>
+    <div class="col">
+      <div class="take" style="margin-bottom: 30px;"><p>Em negrito, o melhor de cada nível. <b>PSNR e SSIM não concordam</b> sobre o vencedor em 1 e 4 SPP.</p></div>
+      <p>Só o <b>bilateral</b> melhorou as duas métricas em todos os níveis.</p>
+      <p style="margin-top: 18px;">O <b>gaussiano</b> piora o PSNR com 64 SPP: −2,2 dB.</p>
+      <p style="margin-top: 18px;">Custo de filtrar, em amostras: gaussiano e bilateral ≈ 0,3 SPP; mediana ≈ 5,4 SPP.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>5</span></div>
+</section>
+
+<!-- 6 · QUALIDADE x CUSTO -->
+<section class="slide">
+  <div class="kicker">Resultados · qualidade × custo</div>
+  <h1>Com 4 SPP filtrado, chega perto de 64 SPP em SSIM</h1>
+  <img class="fig lim" style="margin-top: 30px;" src="../figuras/fig3_qualidade_custo.png" alt="Qualidade por custo">
+  <div class="body" style="margin-top: 26px;">
+    <div class="col"><div class="take"><p><b>4 SPP + bilateral:</b> SSIM 0,891 em 0,42 s.<br><b>64 SPP sem filtro:</b> SSIM 0,908 em 1,40 s.</p></div></div>
+    <div class="col"><p style="font-size: 26px;">Em amostras equivalentes sem filtro, 4 SPP filtrado vale <b>35 a 53 SPP pelo SSIM</b>, mas só <b>9 a 15 SPP pelo MSE</b>. O tamanho do ganho depende da métrica.</p></div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>6</span></div>
+</section>
+
+<!-- 7 · LOG-LOG -->
+<section class="slide">
+  <div class="kicker">Resultados · teoria</div>
+  <h1>O erro cai quase como 1/N, e a vantagem do filtro encolhe</h1>
+  <div class="body">
+    <div class="col" style="flex: 1.25;"><img class="fig" src="../figuras/fig2_loglog_mse.png" alt="MSE log-log"></div>
+    <div class="col">
+      <div class="stat"><div class="big">−0,90</div><div class="lbl">inclinação do MSE sem filtro em log-log, de 1 a 256 SPP. Teoria: −1. O desvio vem do ruído que ainda resta na referência e do <i>clamp</i>.</div></div>
+      <h2>Ganho de PSNR do gaussiano</h2>
+      <table style="width: 85%;">
+        <tr><th>SPP</th><th class="n">1</th><th class="n">4</th><th class="n">16</th><th class="n">64</th></tr>
+        <tr><td>Ganho (dB)</td><td class="n">+5,6</td><td class="n">+5,1</td><td class="n">+2,4</td><td class="n best">−2,2</td></tr>
+      </table>
+      <p style="margin-top: 26px;">Quando o ruído já é baixo, o borramento das bordas pesa mais que o ruído removido.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>7</span></div>
+</section>
+
+<!-- 8 · ESPECTRO -->
+<section class="slide">
+  <div class="kicker">Leitura de PDSI · frequência</div>
+  <h1>O ruído de Monte Carlo é quase branco</h1>
+  <img class="fig lim" style="margin-top: 30px;" src="../figuras/fig6_espectro_ruido.png" alt="Espectro do ruído">
+  <div class="body" style="margin-top: 26px;">
+    <div class="col"><p style="font-size: 26px;">Espectro radial do resíduo (render − referência). <b>Sem filtro</b>, a potência é plana nas médias e altas frequências e cai ~3× a cada 4× amostras.</p></div>
+    <div class="col"><p style="font-size: 26px;">Os filtros são <b>passa-baixas</b>: o gaussiano corta mais; o bilateral, menos. <b>Nenhum mexe nas baixas frequências</b>: manchas largas de luz errada só saem com mais amostras.</p></div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>8</span></div>
+</section>
+
+<!-- 9 · RECORTES -->
+<section class="slide">
+  <div class="kicker">Resultados · qualitativo</div>
+  <h1>Uma métrica só não basta: olhe os recortes</h1>
+  <img class="fig" style="margin-top: 26px; width: 92%; align-self: center;" src="../figuras/fig4_recortes_04spp.png" alt="Recortes 4 SPP">
+  <div class="body" style="margin-top: 18px; gap: 40px;">
+    <div class="col"><p style="font-size: 24px;"><span class="dot" style="background: var(--g)"></span><b>Gaussiano</b> borra a argamassa dos tijolos.</p></div>
+    <div class="col"><p style="font-size: 24px;"><span class="dot" style="background: var(--m)"></span><b>Mediana</b> tira os pontos brilhantes, mas é ~20× mais lenta.</p></div>
+    <div class="col"><p style="font-size: 24px;"><span class="dot" style="background: var(--b)"></span><b>Bilateral</b> preserva bordas e deixa passar pontos isolados.</p></div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>9</span></div>
+</section>
+
+<!-- 10 · FECHAMENTO -->
+<section class="slide">
+  <div class="kicker">Resposta parcial</div>
+  <h1>Filtrar compensa com poucas amostras; com muitas, só o bilateral</h1>
+  <div class="body">
+    <div class="col">
+      <h2>O que já dá para afirmar</h2>
+      <ul>
+        <li>Com 1 a 16 SPP, os três filtros melhoram PSNR e SSIM por menos de 0,1 s.</li>
+        <li>Com 64 SPP, o gaussiano piora o erro; o bilateral ainda ajuda.</li>
+        <li>O ranking dos filtros muda com a métrica, como no artigo-espelho.</li>
+        <li>Erro de baixa frequência não sai com filtro espacial.</li>
+      </ul>
+      <h2 style="margin-top: 30px;">Limitações</h2>
+      <ul class="muted">
+        <li>Uma cena e uma seed por nível.</li>
+        <li>Parâmetros de 16 SPP são fracos para 1 SPP (exigência do protocolo).</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h2>Até o CHK3 (04/12)</h2>
+      <div class="flow" style="flex-direction: column;">
+        <div><b>Mais seeds</b>barras de variação nas métricas</div>
+        <div><b>Comparação em tempo igual</b>cada condição filtrada contra a sem filtro de custo mais próximo</div>
+        <div><b>Segunda cena</b>para ver se as conclusões se mantêm</div>
+        <div><b>Mapa final qualidade × custo</b>resposta à pergunta de pesquisa</div>
+      </div>
+      <p style="margin-top: 34px; font-size: 34px; font-weight: 700;">Obrigado · Perguntas?</p>
+    </div>
+  </div>
+  <div class="foot"><span>Turing · PDSI · CHK2</span><span>10</span></div>
+</section>
+
+<!-- 11 · REFERÊNCIAS -->
+<section class="slide refs">
+  <div class="kicker">Referências</div>
+  <div style="margin-top: 36px; columns: 2; column-gap: 70px;">
+    <p>DAMMERTZ, H. et al. Edge-avoiding À-Trous wavelet transform for fast global illumination filtering. HPG, 2010.</p>
+    <p>GONZALEZ, R. C.; WOODS, R. E. Digital image processing. 3. ed. Pearson Prentice Hall, 2008.</p>
+    <p>KAJIYA, J. T. The rendering equation. ACM SIGGRAPH Computer Graphics, v. 20, n. 4, 1986.</p>
+    <p>LI, T.-M.; WU, Y.-T.; CHUANG, Y.-Y. SURE-based optimization for adaptive sampling and reconstruction. ACM TOG, v. 31, n. 6, 2012. (artigo-espelho)</p>
+    <p>MARQUES FILHO, O.; VIEIRA NETO, H. Processamento digital de imagens. Brasport, 1999.</p>
+    <p>NVIDIA. NVIDIA RTX technology realizes dream of real-time cinematic rendering. NVIDIA Newsroom, 19 mar. 2018.</p>
+    <p>NVIDIA. NVIDIA reinvents computer graphics with Turing architecture. NVIDIA Newsroom, 13 ago. 2018.</p>
+    <p>NVIDIA. NVIDIA unveils Quadro RTX, world's first ray-tracing GPU. NVIDIA Newsroom, 13 ago. 2018.</p>
+    <p>PHARR, M.; JAKOB, W.; HUMPHREYS, G. Physically based rendering: from theory to implementation. 4. ed. MIT Press, 2023.</p>
+    <p>TOMASI, C.; MANDUCHI, R. Bilateral filtering for gray and color images. ICCV, 1998.</p>
+    <p>WANG, Z. et al. Image quality assessment: from error visibility to structural similarity. IEEE TIP, v. 13, n. 4, 2004.</p>
+    <p>WHITTLE, J.; JONES, M. W.; MANTIUK, R. Analysis of reported error in Monte Carlo rendered images. The Visual Computer, 2017.</p>
+    <p>ZWICKER, M. et al. Recent advances in adaptive sampling and reconstruction for Monte Carlo rendering. CGF, v. 34, n. 2, 2015.</p>
+  </div>
+  <div class="foot"><span>Referências completas em ABNT no README do repositório</span><span>11</span></div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,883 @@
+{
+  "seeds": [
+    0,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds_vs_filtros": [
+    {
+      "cena": 1,
+      "spp": 1,
+      "metrica": "psnr_db",
+      "ordem": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.03416786218085001,
+      "menor_diferenca_entre_filtros_vizinhos": 1.31359335743511,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 1,
+      "metrica": "ssim",
+      "ordem": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.0011630132898003001,
+      "menor_diferenca_entre_filtros_vizinhos": 0.030804109573364324,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 4,
+      "metrica": "psnr_db",
+      "ordem": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.026138898321406322,
+      "menor_diferenca_entre_filtros_vizinhos": 0.7608834013534782,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 4,
+      "metrica": "ssim",
+      "ordem": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.0007089401142823202,
+      "menor_diferenca_entre_filtros_vizinhos": 0.0077291488647460715,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 16,
+      "metrica": "psnr_db",
+      "ordem": [
+        "mediana",
+        "bilateral",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.058882599941608424,
+      "menor_diferenca_entre_filtros_vizinhos": 0.3375824024858858,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 16,
+      "metrica": "ssim",
+      "ordem": [
+        "bilateral",
+        "mediana",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.0008047374812013922,
+      "menor_diferenca_entre_filtros_vizinhos": 0.00665438175201416,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 64,
+      "metrica": "psnr_db",
+      "ordem": [
+        "bilateral",
+        "sem_filtro",
+        "mediana",
+        "gaussiano"
+      ],
+      "maior_dp_entre_seeds": 0.02802055392038458,
+      "menor_diferenca_entre_filtros_vizinhos": 0.3301055264230186,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 1,
+      "spp": 64,
+      "metrica": "ssim",
+      "ordem": [
+        "bilateral",
+        "mediana",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.00027484716943915394,
+      "menor_diferenca_entre_filtros_vizinhos": 0.00725146532058718,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 1,
+      "metrica": "psnr_db",
+      "ordem": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.018735725602709287,
+      "menor_diferenca_entre_filtros_vizinhos": 2.0689078778421823,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 1,
+      "metrica": "ssim",
+      "ordem": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.0010127069822351204,
+      "menor_diferenca_entre_filtros_vizinhos": 0.003956663608550959,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 4,
+      "metrica": "psnr_db",
+      "ordem": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.03993361657120311,
+      "menor_diferenca_entre_filtros_vizinhos": 1.1151712951681922,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 4,
+      "metrica": "ssim",
+      "ordem": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.0004176215278411279,
+      "menor_diferenca_entre_filtros_vizinhos": 0.0012007117271424228,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 16,
+      "metrica": "psnr_db",
+      "ordem": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.06140915900967121,
+      "menor_diferenca_entre_filtros_vizinhos": 0.6882754694590005,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 16,
+      "metrica": "ssim",
+      "ordem": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.00042067705789347723,
+      "menor_diferenca_entre_filtros_vizinhos": 0.002054786682128884,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 64,
+      "metrica": "psnr_db",
+      "ordem": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.026734714024364573,
+      "menor_diferenca_entre_filtros_vizinhos": 0.2868076126377943,
+      "pares_dentro_de_2dp": []
+    },
+    {
+      "cena": 2,
+      "spp": 64,
+      "metrica": "ssim",
+      "ordem": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "maior_dp_entre_seeds": 0.00018136804602317253,
+      "menor_diferenca_entre_filtros_vizinhos": 0.00048134326934823335,
+      "pares_dentro_de_2dp": []
+    }
+  ],
+  "ordem_filtros": [
+    {
+      "spp": 1,
+      "metrica": "psnr_db",
+      "cena1": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": true,
+      "mesmo_primeiro": true
+    },
+    {
+      "spp": 1,
+      "metrica": "ssim",
+      "cena1": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": true,
+      "mesmo_primeiro": true
+    },
+    {
+      "spp": 4,
+      "metrica": "psnr_db",
+      "cena1": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": true,
+      "mesmo_primeiro": true
+    },
+    {
+      "spp": 4,
+      "metrica": "ssim",
+      "cena1": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "igual": true,
+      "mesmo_primeiro": true
+    },
+    {
+      "spp": 16,
+      "metrica": "psnr_db",
+      "cena1": [
+        "mediana",
+        "bilateral",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "gaussiano",
+        "mediana",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": false,
+      "mesmo_primeiro": false
+    },
+    {
+      "spp": 16,
+      "metrica": "ssim",
+      "cena1": [
+        "bilateral",
+        "mediana",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "bilateral",
+        "gaussiano",
+        "mediana",
+        "sem_filtro"
+      ],
+      "igual": false,
+      "mesmo_primeiro": true
+    },
+    {
+      "spp": 64,
+      "metrica": "psnr_db",
+      "cena1": [
+        "bilateral",
+        "sem_filtro",
+        "mediana",
+        "gaussiano"
+      ],
+      "cena2": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": false,
+      "mesmo_primeiro": false
+    },
+    {
+      "spp": 64,
+      "metrica": "ssim",
+      "cena1": [
+        "bilateral",
+        "mediana",
+        "gaussiano",
+        "sem_filtro"
+      ],
+      "cena2": [
+        "mediana",
+        "gaussiano",
+        "bilateral",
+        "sem_filtro"
+      ],
+      "igual": false,
+      "mesmo_primeiro": false
+    }
+  ],
+  "revisao_chk2": {
+    "psnr_vs_ssim": [
+      {
+        "spp": 1,
+        "fonte": "seed0",
+        "melhor_psnr": "gaussiano",
+        "melhor_ssim": "mediana",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "gaussiano",
+          "mediana",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "mediana",
+          "gaussiano",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 1,
+        "fonte": "media",
+        "melhor_psnr": "gaussiano",
+        "melhor_ssim": "mediana",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "gaussiano",
+          "mediana",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "mediana",
+          "gaussiano",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 4,
+        "fonte": "seed0",
+        "melhor_psnr": "gaussiano",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "gaussiano",
+          "mediana",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "gaussiano",
+          "mediana",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 4,
+        "fonte": "media",
+        "melhor_psnr": "gaussiano",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "gaussiano",
+          "mediana",
+          "bilateral",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "gaussiano",
+          "mediana",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 16,
+        "fonte": "seed0",
+        "melhor_psnr": "mediana",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "mediana",
+          "bilateral",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "mediana",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 16,
+        "fonte": "media",
+        "melhor_psnr": "mediana",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": true,
+        "ordem_psnr": [
+          "mediana",
+          "bilateral",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "mediana",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": true,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": true,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 64,
+        "fonte": "seed0",
+        "melhor_psnr": "bilateral",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": false,
+        "ordem_psnr": [
+          "bilateral",
+          "sem_filtro",
+          "mediana",
+          "gaussiano"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "mediana",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": false,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": false,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      },
+      {
+        "spp": 64,
+        "fonte": "media",
+        "melhor_psnr": "bilateral",
+        "melhor_ssim": "bilateral",
+        "discordam_no_melhor": false,
+        "ordem_psnr": [
+          "bilateral",
+          "sem_filtro",
+          "mediana",
+          "gaussiano"
+        ],
+        "ordem_ssim": [
+          "bilateral",
+          "mediana",
+          "gaussiano",
+          "sem_filtro"
+        ],
+        "discordam_na_ordem": true,
+        "filtro_melhora_sobre_sem_filtro": {
+          "gaussiano": {
+            "psnr": false,
+            "ssim": true
+          },
+          "mediana": {
+            "psnr": false,
+            "ssim": true
+          },
+          "bilateral": {
+            "psnr": true,
+            "ssim": true
+          }
+        }
+      }
+    ],
+    "inclinacao_mse_sem_filtro": {
+      "teoria": -1.0,
+      "ajuste_total_media_seeds": -0.8966650304639687,
+      "ajuste_total_seed0": -0.8961124440869276,
+      "por_trecho_media_seeds": [
+        {
+          "de": 1,
+          "ate": 4,
+          "inclinacao_log_log": -0.8556000495088074
+        },
+        {
+          "de": 4,
+          "ate": 16,
+          "inclinacao_log_log": -0.881996865856207
+        },
+        {
+          "de": 16,
+          "ate": 64,
+          "inclinacao_log_log": -0.9115194787089064
+        },
+        {
+          "de": 64,
+          "ate": 256,
+          "inclinacao_log_log": -0.9374505859633668
+        }
+      ],
+      "por_trecho_seed0": [
+        {
+          "de": 1,
+          "ate": 4,
+          "inclinacao_log_log": -0.8503954448659226
+        },
+        {
+          "de": 4,
+          "ate": 16,
+          "inclinacao_log_log": -0.8867917318664313
+        },
+        {
+          "de": 16,
+          "ate": 64,
+          "inclinacao_log_log": -0.90863687582624
+        },
+        {
+          "de": 64,
+          "ate": 256,
+          "inclinacao_log_log": -0.9370238640297099
+        }
+      ],
+      "por_trecho_chk2_m5": [
+        {
+          "de": 1,
+          "ate": 4,
+          "inclinacao_log_log": -0.8503817220973515
+        },
+        {
+          "de": 4,
+          "ate": 16,
+          "inclinacao_log_log": -0.8868058440648099
+        },
+        {
+          "de": 16,
+          "ate": 64,
+          "inclinacao_log_log": -0.9086046365031107
+        },
+        {
+          "de": 64,
+          "ate": 256,
+          "inclinacao_log_log": -0.937019220210485
+        }
+      ]
+    },
+    "custo_filtros_ms": {
+      "gaussiano": {
+        "media": 9.514695007237606,
+        "min": 8.93560005351901,
+        "max": 10.579800000414252
+      },
+      "mediana": {
+        "media": 114.54447998839896,
+        "min": 103.65029994864017,
+        "max": 122.15239997021854
+      },
+      "bilateral": {
+        "media": 4.842607499449514,
+        "min": 4.647299996577203,
+        "max": 5.10989991016686
+      }
+    },
+    "implementacoes": {
+      "gaussiano": "scipy.ndimage.gaussian_filter (CPU)",
+      "mediana": "scipy.ndimage.median_filter (CPU, um núcleo)",
+      "bilateral": "cv2.bilateralFilter (CPU, OpenCV)"
+    },
+    "grade_calibracao_testada": {
+      "gaussiano": {
+        "n": 8,
+        "valores": [
+          {
+            "sigma": 0.5
+          },
+          {
+            "sigma": 0.75
+          },
+          {
+            "sigma": 1.0
+          },
+          {
+            "sigma": 1.25
+          },
+          {
+            "sigma": 1.5
+          },
+          {
+            "sigma": 2.0
+          },
+          {
+            "sigma": 2.5
+          },
+          {
+            "sigma": 3.0
+          }
+        ]
+      },
+      "mediana": {
+        "n": 4,
+        "valores": [
+          {
+            "janela": 3
+          },
+          {
+            "janela": 5
+          },
+          {
+            "janela": 7
+          },
+          {
+            "janela": 9
+          }
+        ]
+      },
+      "bilateral": {
+        "n": 20,
+        "valores": [
+          {
+            "sigma_espacial": 1.0,
+            "sigma_cor": 0.05
+          },
+          {
+            "sigma_espacial": 1.0,
+            "sigma_cor": 0.1
+          },
+          {
+            "sigma_espacial": 1.0,
+            "sigma_cor": 0.2
+          },
+          {
+            "sigma_espacial": 1.0,
+            "sigma_cor": 0.3
+          },
+          {
+            "sigma_espacial": 1.0,
+            "sigma_cor": 0.5
+          },
+          {
+            "sigma_espacial": 2.0,
+            "sigma_cor": 0.05
+          },
+          {
+            "sigma_espacial": 2.0,
+            "sigma_cor": 0.1
+          },
+          {
+            "sigma_espacial": 2.0,
+            "sigma_cor": 0.2
+          },
+          {
+            "sigma_espacial": 2.0,
+            "sigma_cor": 0.3
+          },
+          {
+            "sigma_espacial": 2.0,
+            "sigma_cor": 0.5
+          },
+          {
+            "sigma_espacial": 3.0,
+            "sigma_cor": 0.05
+          },
+          {
+            "sigma_espacial": 3.0,
+            "sigma_cor": 0.1
+          },
+          {
+            "sigma_espacial": 3.0,
+            "sigma_cor": 0.2
+          },
+          {
+            "sigma_espacial": 3.0,
+            "sigma_cor": 0.3
+          },
+          {
+            "sigma_espacial": 3.0,
+            "sigma_cor": 0.5
+          },
+          {
+            "sigma_espacial": 5.0,
+            "sigma_cor": 0.05
+          },
+          {
+            "sigma_espacial": 5.0,
+            "sigma_cor": 0.1
+          },
+          {
+            "sigma_espacial": 5.0,
+            "sigma_cor": 0.2
+          },
+          {
+            "sigma_espacial": 5.0,
+            "sigma_cor": 0.3
+          },
+          {
+            "sigma_espacial": 5.0,
+            "sigma_cor": 0.5
+          }
+        ]
+      }
+    }
+  }
+}

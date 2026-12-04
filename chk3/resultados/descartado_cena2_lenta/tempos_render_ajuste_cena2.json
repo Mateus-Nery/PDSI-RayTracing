@@ -1,0 +1,166 @@
+{
+  "blender": "5.3.0",
+  "cena": 2,
+  "dispositivo": "GPU OptiX: NVIDIA GeForce RTX 5070 Ti, NVIDIA GeForce RTX 5070 Ti",
+  "maquina": "AMD64 Windows-11-10.0.26200-SP0 | Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "resolucao": [
+    960,
+    540
+  ],
+  "config_fixa": {
+    "denoising": false,
+    "amostragem_adaptativa": false,
+    "max_bounces": 12,
+    "clamp_direto": 0.0,
+    "clamp_indireto": 10.0,
+    "pixel_filter_px": 1.5,
+    "view_transform": "Standard",
+    "formato": "PNG RGB 16 bits"
+  },
+  "observacao_tempo": "tempo de parede de bpy.ops.render.render, inclui sincronização da cena e escrita do PNG; mediana de 3 repetições para spp <= 1024 (acima disso, 1 execução); 1 render de aquecimento descartado",
+  "renders": [
+    {
+      "nome": "cena2_ajuste_0001spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0001spp_s0.png",
+      "spp": 1,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0289005000377074,
+        0.9999542000005022,
+        1.04253430000972
+      ],
+      "tempo_mediano_s": 1.0289005000377074
+    },
+    {
+      "nome": "cena2_ajuste_0002spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0002spp_s0.png",
+      "spp": 2,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        0.9929221000056714,
+        0.9979032999835908,
+        1.0003688000142574
+      ],
+      "tempo_mediano_s": 0.9979032999835908
+    },
+    {
+      "nome": "cena2_ajuste_0004spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0004spp_s0.png",
+      "spp": 4,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0365234999917448,
+        1.0149688000092283,
+        1.0604503999929875
+      ],
+      "tempo_mediano_s": 1.0365234999917448
+    },
+    {
+      "nome": "cena2_ajuste_0008spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0008spp_s0.png",
+      "spp": 8,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.044912299956195,
+        1.0639046999858692,
+        1.0762507000472397
+      ],
+      "tempo_mediano_s": 1.0639046999858692
+    },
+    {
+      "nome": "cena2_ajuste_0016spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0016spp_s0.png",
+      "spp": 16,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.15664350008592,
+        1.0402082999935374,
+        1.0601487000240013
+      ],
+      "tempo_mediano_s": 1.0601487000240013
+    },
+    {
+      "nome": "cena2_ajuste_0032spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0032spp_s0.png",
+      "spp": 32,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.0915778999915347,
+        1.125690700020641,
+        1.128908000071533
+      ],
+      "tempo_mediano_s": 1.125690700020641
+    },
+    {
+      "nome": "cena2_ajuste_0064spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0064spp_s0.png",
+      "spp": 64,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.23318549990654,
+        1.2877720999531448,
+        1.2564942999742925
+      ],
+      "tempo_mediano_s": 1.2564942999742925
+    },
+    {
+      "nome": "cena2_ajuste_0128spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0128spp_s0.png",
+      "spp": 128,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        1.5621486000018194,
+        1.587736500077881,
+        1.6026910999789834
+      ],
+      "tempo_mediano_s": 1.587736500077881
+    },
+    {
+      "nome": "cena2_ajuste_0256spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0256spp_s0.png",
+      "spp": 256,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        2.1524077000794932,
+        2.2163754999637604,
+        2.211517099989578
+      ],
+      "tempo_mediano_s": 2.211517099989578
+    },
+    {
+      "nome": "cena2_ajuste_0512spp_s0",
+      "arquivo": "renders\\cena2_ajuste_0512spp_s0.png",
+      "spp": 512,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        3.193373200017959,
+        3.2318484999705106,
+        3.2473312000511214
+      ],
+      "tempo_mediano_s": 3.2318484999705106
+    },
+    {
+      "nome": "cena2_ajuste_1024spp_s0",
+      "arquivo": "renders\\cena2_ajuste_1024spp_s0.png",
+      "spp": 1024,
+      "seed": 0,
+      "papel": "chk3",
+      "tempos_s": [
+        5.58727869996801,
+        5.6823238000506535,
+        5.676816800027154
+      ],
+      "tempo_mediano_s": 5.676816800027154
+    }
+  ]
+}
